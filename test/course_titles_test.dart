@@ -8,19 +8,22 @@ import 'package:phrase_flow/growth_widgets.dart';
 import 'package:phrase_flow/stages.dart';
 
 void main() {
-  final catalog = Question.decode(
-    File('assets/questions.json').readAsStringSync(),
-  );
+  final catalog = [
+    ...Question.decode(File('assets/questions.json').readAsStringSync()),
+    ...Question.decode(File('assets/foundations.json').readAsStringSync()),
+  ];
   test(
-    '85 category-specific titles preserve stage IDs and question assignments',
+    '119 category-specific titles preserve stage IDs and question assignments',
     () {
       expect(
         categoryTitles.keys.toSet(),
         interestCategories.map((c) => c.id).toSet(),
       );
       expect(categoryTitles.values.expand((s) => s).toSet().length, 85);
+      expect(foundationTitles.values.expand((s) => s).toSet().length, 34);
       for (final c in interestCategories) {
         expect(categoryTitles[c.id]!.length, 5);
+        expect(foundationTitles[c.id]!.length, 2);
         for (final stage in courseLevels) {
           final named = courseLevel(stage.key, category: c.id);
           expect(named.key, stage.key);
@@ -57,9 +60,9 @@ void main() {
           );
           await t.pumpAndSettle();
 
-          await t.tap(find.byTooltip('レベル5 ？？？'));
+          await t.tap(find.byTooltip('レベル7 ？？？'));
           await t.pumpAndSettle();
-          await t.ensureVisible(find.text('レベル5 ？？？の挑戦問題へ'));
+          await t.ensureVisible(find.text('レベル7 ？？？の挑戦問題へ'));
           await t.pumpAndSettle();
           expect(t.takeException(), isNull, reason: '${c.id} text $scale');
         }

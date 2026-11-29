@@ -39,7 +39,7 @@ void main() {
       await tester.pumpAndSettle();
       for (var set = 0; set < 3; set++) {
         await tap(tester, 'スキルツリーを見る');
-        await tap(tester, 'レベル1 家事勉強中の学習へ');
+        await tap(tester, 'レベル3 家事勉強中の学習へ');
         for (var index = 0; index < 10; index++) {
           await tap(tester, '答えを表示');
           expect(requests, 0);
@@ -50,7 +50,7 @@ void main() {
         expect(requests, set == 2 ? 1 : 0);
       }
       await tap(tester, 'スキルツリーを見る');
-      await tap(tester, 'レベル1 家事勉強中の学習へ');
+      await tap(tester, 'レベル3 家事勉強中の学習へ');
       await tap(tester, '答えを表示');
       await tap(tester, 'できた');
       expect(requests, 1);

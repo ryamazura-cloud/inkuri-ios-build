@@ -47,7 +47,7 @@ void main() {
     await tester.pumpAndSettle();
     for (var set = 0; set < 2; set++) {
       await tap(tester, 'スキルツリーを見る');
-      await tap(tester, 'レベル1 家事勉強中の学習へ');
+      await tap(tester, 'レベル3 家事勉強中の学習へ');
       await tap(tester, '答えを表示');
       await tap(tester, 'できた');
       expect(requests, 0);
@@ -70,8 +70,8 @@ void main() {
     await tap(tester, 'スキルツリーを見る');
     await chooseAvailableInterest(tester);
     expect(find.text('スキルツリー'), findsOneWidget);
-    expect(find.text('ライフスタイル・レベル1 家事勉強中'), findsOneWidget);
-    await tap(tester, 'レベル1 家事勉強中の学習へ');
+    expect(find.text('ライフスタイル・レベル3 家事勉強中'), findsOneWidget);
+    await tap(tester, 'レベル3 家事勉強中の学習へ');
     expect(find.text(question.japanese), findsOneWidget);
     await tap(tester, '答えを表示');
     await tap(tester, 'できた');
@@ -189,16 +189,17 @@ void main() {
     await tester.pumpAndSettle();
     await tap(tester, 'スキルツリーを見る');
     await chooseAvailableInterest(tester);
-    await tap(tester, 'Lv. 2');
+    await tester.tap(find.byTooltip('レベル4 ？？？'));
+    await tester.pumpAndSettle();
     await tester.scrollUntilVisible(
-      find.text('レベル2 ？？？の学習へ'),
+      find.text('レベル4 ？？？の学習へ'),
       180,
       scrollable: find.byType(Scrollable).first,
     );
     expect(
       tester
           .widget<OutlinedButton>(
-            find.widgetWithText(OutlinedButton, 'レベル2 ？？？の学習へ').first,
+            find.widgetWithText(OutlinedButton, 'レベル4 ？？？の学習へ').first,
           )
           .onPressed,
       isNull,
@@ -209,8 +210,9 @@ void main() {
       2000,
     );
     await tester.pumpAndSettle();
-    await tap(tester, 'Lv. 1');
-    await tap(tester, 'レベル1 家事勉強中の学習へ');
+    await tester.tap(find.byTooltip('レベル3 家事勉強中'));
+    await tester.pumpAndSettle();
+    await tap(tester, 'レベル3 家事勉強中の学習へ');
     await tap(tester, '答えを表示');
     await tap(tester, 'できた');
     await tap(tester, 'ホームに戻る');

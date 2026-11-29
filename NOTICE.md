@@ -8,10 +8,10 @@ Noto Sans JPの可変フォントを同梱しています。
 
 Flutter、Flutterプラグイン、Material / Cupertinoアイコンの各ライセンスは、それぞれのパッケージおよびアプリ内「このアプリについて」→ライセンスから確認できます。
 
-教材1,733問は本プロジェクト向けに作成したものです。公開前に校閲を行ってください。
+冒険モードの教材2,073問は本プロジェクト向けに作成したものです。公開前に校閲を行ってください。
 
 ## 同梱したAI音声
-3,467例文の音声はKokoro-82M v1.0（fp32）を使い、af_heartの声でPC上で生成しました。AIが合成した声です。モデル本体はアプリに含めていません。
+同梱した4,217本の音声はKokoro-82M v1.0（fp32）を使い、af_heartの声でPC上で生成しました。AIが合成した声です。モデル本体はアプリに含めていません。
 
 - モデル：[Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M)
 - 推論形式：[ONNXモデル](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX)

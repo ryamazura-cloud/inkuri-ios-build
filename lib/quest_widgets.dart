@@ -13,66 +13,8 @@ class QuestReceipt {
   final GrowthProgress before, after;
 }
 
-class HomeLearningActions extends StatelessWidget {
-  const HomeLearningActions({
-    super.key,
-    required this.weakCount,
-    required this.claimable,
-    required this.onReview,
-    required this.onQuests,
-    this.reviewKey,
-  });
-  final int weakCount, claimable;
-  final VoidCallback? onReview;
-  final VoidCallback onQuests;
-  final GlobalKey? reviewKey;
-  @override
-  Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, constraints) {
-      final review = FilledButton.icon(
-        key: reviewKey,
-        onPressed: onReview,
-        style: FilledButton.styleFrom(
-          backgroundColor: const Color(0xFF176B61),
-          foregroundColor: Colors.white,
-          disabledBackgroundColor: const Color(0xFFE1E8E5),
-          disabledForegroundColor: const Color(0xFF687A77),
-        ),
-        icon: const Icon(Icons.replay),
-        label: Text('復習（$weakCount問）'),
-      );
-      final quests = OutlinedButton.icon(
-        onPressed: onQuests,
-        icon: Badge(
-          isLabelVisible: claimable > 0,
-          label: Text('$claimable'),
-          child: const Icon(Icons.emoji_events_outlined),
-        ),
-        label: const Text('クエスト'),
-      );
-      if (constraints.maxWidth < 340 ||
-          MediaQuery.textScalerOf(context).scale(14) > 18) {
-        return Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [review, const SizedBox(height: 6), quests],
-        );
-      }
-      return IntrinsicHeight(
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Expanded(flex: 3, child: review),
-            const SizedBox(width: 8),
-            Expanded(flex: 2, child: quests),
-          ],
-        ),
-      );
-    },
-  );
-}
-
-class QuestPage extends StatefulWidget {
-  const QuestPage({
+class QuestList extends StatefulWidget {
+  const QuestList({
     super.key,
     required this.data,
     required this.onClaim,
@@ -84,10 +26,10 @@ class QuestPage extends StatefulWidget {
   final bool ticketsEnabled;
   final DateTime Function()? now;
   @override
-  State<QuestPage> createState() => _QuestPageState();
+  State<QuestList> createState() => _QuestListState();
 }
 
-class _QuestPageState extends State<QuestPage> with WidgetsBindingObserver {
+class _QuestListState extends State<QuestList> with WidgetsBindingObserver {
   bool busy = false;
   Timer? timer;
   late String currentDay;
@@ -167,102 +109,92 @@ class _QuestPageState extends State<QuestPage> with WidgetsBindingObserver {
     final streak = currentStreak(learningDays, date);
     final week = questWeekStart(date);
     final growth = GrowthProgress(data);
-    return Scaffold(
-      appBar: AppBar(title: const Text('クエスト')),
-      body: SafeArea(
-        child: ListView(
-          padding: const EdgeInsets.all(24),
-          children: [
-            const Text(
-              '小さな一歩が、次のレベルへ。',
-              style: TextStyle(fontSize: 23, fontWeight: FontWeight.w800),
-            ),
-            const SizedBox(height: 8),
-            const Text('冒険も修行も、復習も。取り組んだ分だけクエストが進みます。達成したら報酬を受け取りましょう。'),
-            const SizedBox(height: 16),
-            Text(
-              '共通 Lv. ${growth.level} ・ 累計 ${growth.xp} EXP',
-              style: const TextStyle(fontWeight: FontWeight.w700),
-            ),
-            const SizedBox(height: 20),
-            Container(
-              padding: const EdgeInsets.all(18),
-              decoration: BoxDecoration(
-                color: const Color(0xFFE4EDE7),
-                borderRadius: BorderRadius.circular(22),
-              ),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  Text(
-                    '今週の冒険　${date.month}月${date.day}日',
-                    style: const TextStyle(fontWeight: FontWeight.w700),
-                  ),
-                  const SizedBox(height: 12),
-                  LayoutBuilder(
-                    builder: (context, constraints) => Wrap(
-                      spacing: 6,
-                      runSpacing: 8,
-                      children: [
-                        for (var i = 0; i < 7; i++)
-                          _DayStamp(
-                            width:
-                                MediaQuery.textScalerOf(context).scale(14) > 18
-                                ? 44
-                                : ((constraints.maxWidth - 36) / 7)
-                                      .clamp(28, 40)
-                                      .toDouble(),
-                            label: ['月', '火', '水', '木', '金', '土', '日'][i],
-                            studied: learningDays.contains(
-                              dayKey(
-                                DateTime(week.year, week.month, week.day + i),
-                              ),
-                            ),
-                            today:
-                                dayKey(
-                                  DateTime(week.year, week.month, week.day + i),
-                                ) ==
-                                dayKey(date),
-                          ),
-                      ],
-                    ),
-                  ),
-                  const SizedBox(height: 12),
-                  Text(
-                    streak > 0
-                        ? '$streak日連続で学習中。今日も一歩ずつ！'
-                        : '1問学ぶと、今日の冒険に足あとがつきます。',
-                  ),
-                  const SizedBox(height: 6),
-                  const Text(
-                    '休んだ日があっても、獲得したEXPや役職はそのままです。',
-                    style: TextStyle(fontSize: 12),
-                  ),
-                ],
-              ),
-            ),
-            const SizedBox(height: 24),
-            const Text(
-              '今日のクエスト',
-              style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700),
-            ),
-            for (final quest in quests.where((q) => !q.weekly))
-              _questCard(quest),
-            const SizedBox(height: 16),
-            const Text(
-              '週間クエスト',
-              style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700),
-            ),
-            for (final quest in quests.where((q) => q.weekly))
-              _questCard(quest),
-            const SizedBox(height: 16),
-            const Text(
-              '正解できた数ではなく、自己評価まで取り組んだ回数で進みます。報酬は各クエストにつき期間内に1回。日替わりは午前0時、週間は月曜日に切り替わります。復習の回数はこの機能の追加後から記録します。',
-              style: TextStyle(fontSize: 13, height: 1.7),
-            ),
-          ],
+    return ListView(
+      padding: const EdgeInsets.all(24),
+      children: [
+        const Text(
+          '小さな一歩が、次のレベルへ。',
+          style: TextStyle(fontSize: 23, fontWeight: FontWeight.w800),
         ),
-      ),
+        const SizedBox(height: 8),
+        const Text('冒険も修行も、復習も。取り組んだ分だけクエストが進みます。達成したら報酬を受け取りましょう。'),
+        const SizedBox(height: 16),
+        Text(
+          '共通 Lv. ${growth.level} ・ 累計 ${growth.xp} EXP',
+          style: const TextStyle(fontWeight: FontWeight.w700),
+        ),
+        const SizedBox(height: 20),
+        Container(
+          padding: const EdgeInsets.all(18),
+          decoration: BoxDecoration(
+            color: const Color(0xFFE4EDE7),
+            borderRadius: BorderRadius.circular(22),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Text(
+                '今週の冒険　${date.month}月${date.day}日',
+                style: const TextStyle(fontWeight: FontWeight.w700),
+              ),
+              const SizedBox(height: 12),
+              LayoutBuilder(
+                builder: (context, constraints) => Wrap(
+                  spacing: 6,
+                  runSpacing: 8,
+                  children: [
+                    for (var i = 0; i < 7; i++)
+                      _DayStamp(
+                        width: MediaQuery.textScalerOf(context).scale(14) > 18
+                            ? 44
+                            : ((constraints.maxWidth - 36) / 7)
+                                  .clamp(28, 40)
+                                  .toDouble(),
+                        label: ['月', '火', '水', '木', '金', '土', '日'][i],
+                        studied: learningDays.contains(
+                          dayKey(DateTime(week.year, week.month, week.day + i)),
+                        ),
+                        today:
+                            dayKey(
+                              DateTime(week.year, week.month, week.day + i),
+                            ) ==
+                            dayKey(date),
+                      ),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 12),
+              Text(
+                streak > 0
+                    ? '$streak日連続で学習中。今日も一歩ずつ！'
+                    : '1問学ぶと、今日の冒険に足あとがつきます。',
+              ),
+              const SizedBox(height: 6),
+              const Text(
+                '休んだ日があっても、獲得したEXPや役職はそのままです。',
+                style: TextStyle(fontSize: 12),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 24),
+        const Text(
+          '今日のクエスト',
+          style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700),
+        ),
+        for (final quest in quests.where((q) => !q.weekly)) _questCard(quest),
+        const SizedBox(height: 16),
+        const Text(
+          '週間クエスト',
+          style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700),
+        ),
+        for (final quest in quests.where((q) => q.weekly)) _questCard(quest),
+        const SizedBox(height: 16),
+        const Text(
+          '正解できた数ではなく、自己評価まで取り組んだ回数で進みます。報酬は各クエストにつき期間内に1回。日替わりは午前0時、週間は月曜日に切り替わります。復習の回数はこの機能の追加後から記録します。',
+          style: TextStyle(fontSize: 13, height: 1.7),
+        ),
+      ],
     );
   }
 

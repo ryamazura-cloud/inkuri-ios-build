@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       build_number:
-        description: Unused App Store Connect build number for version 1.1
+        description: Unused App Store Connect build number for version 1.2
         required: true
         type: string
       upload_to_app_store:
@@ -131,7 +131,7 @@ jobs:
         run: |
           set -euo pipefail
           [[ "$BUILD_NUMBER" =~ ^[1-9][0-9]*$ ]]
-          flutter build ipa --release --no-pub --build-name 1.1.0 --build-number "$BUILD_NUMBER" --export-options-plist="$RUNNER_TEMP/ExportOptions.plist" \
+          flutter build ipa --release --no-pub --build-name 1.2.0 --build-number "$BUILD_NUMBER" --export-options-plist="$RUNNER_TEMP/ExportOptions.plist" \
             --dart-define=INKURI_IOS_MONETIZATION_PRODUCTION=true \
             --dart-define=INKURI_ADMOB_HOME_BANNER=ca-app-pub-2142000020431433/1508627906 \
             --dart-define=INKURI_ADMOB_HISTORY_BANNER=ca-app-pub-2142000020431433/5429505703 \
@@ -156,7 +156,7 @@ jobs:
           firebase = plistlib.loads((app/'GoogleService-Info.plist').read_bytes())
           entitlements = plistlib.loads((pathlib.Path(os.environ['RUNNER_TEMP'])/'ipa-entitlements.plist').read_bytes())
           assert info['CFBundleIdentifier'] == 'biz.wisemap.encre', 'Bundle mismatch'
-          assert info['CFBundleShortVersionString'] == '1.1.0', 'Version mismatch'
+          assert info['CFBundleShortVersionString'] == '1.2.0', 'Version mismatch'
           assert info['CFBundleVersion'] == os.environ['BUILD_NUMBER'], 'Build mismatch'
           assert info['GADApplicationIdentifier'] == 'ca-app-pub-2142000020431433~3837222433', 'AdMob app mismatch'
           assert info.get('ITSAppUsesNonExemptEncryption') is False, 'Encryption declaration mismatch'
@@ -170,15 +170,15 @@ jobs:
               assert exported.is_file() and hashlib.sha256(exported.read_bytes()).digest() == hashlib.sha256(file.read_bytes()).digest(), 'Bundled asset mismatch: '+str(file)
           audio = len(list((assets/'audio').rglob('*.m4a')))
           characters = len(list((assets/'characters').rglob('*.jpg')))
-          assert audio == 3865 and characters == 85, 'Bundled asset count mismatch'
+          assert audio == 4217 and characters == 119, 'Bundled asset count mismatch'
           ipa = next(pathlib.Path('build/ios/ipa').glob('*.ipa'))
-          report = dict(bundle=info['CFBundleIdentifier'], version=info['CFBundleShortVersionString'], build=info['CFBundleVersion'], sha256=hashlib.sha256(ipa.read_bytes()).hexdigest(), bytes=ipa.stat().st_size, signature_verified=True, distribution_entitlements_verified=True, firebase_app_matches=True, admob_app_matches=True, non_exempt_encryption=False, assets_checked=len(files), audio_clips=audio, character_images=characters)
+          report = dict(bundle=info['CFBundleIdentifier'], version=info['CFBundleShortVersionString'], build=info['CFBundleVersion'], sdk=info.get('DTSDKName'), xcode_build=info.get('DTXcodeBuild'), sha256=hashlib.sha256(ipa.read_bytes()).hexdigest(), bytes=ipa.stat().st_size, signature_verified=True, distribution_entitlements_verified=True, firebase_app_matches=True, admob_app_matches=True, non_exempt_encryption=False, assets_checked=len(files), audio_clips=audio, character_images=characters)
           pathlib.Path('build/ios/ipa/IPA-VERIFICATION.json').write_text(json.dumps(report, indent=2))
           print(json.dumps(report))
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
-          name: inkuri-app-store-1.1-${{ inputs.build_number }}
+          name: inkuri-app-store-1.2-${{ inputs.build_number }}
           path: |
             build/ios/ipa/*.ipa
             build/ios/ipa/IPA-VERIFICATION.json

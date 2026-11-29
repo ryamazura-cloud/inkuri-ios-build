@@ -1,0 +1,5157 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "2026.11.29",
+  "questions": [
+    {
+      "id": "foundation-beauty-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "鏡はここにあります。",
+      "answers": [
+        {
+          "text": "The mirror is here."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "私は毎朝顔を洗います。",
+      "answers": [
+        {
+          "text": "I wash my face every morning."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "この石けんは小さいです。",
+      "answers": [
+        {
+          "text": "This bar of soap is small."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "私のくしは青いです。",
+      "answers": [
+        {
+          "text": "My comb is blue."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "タオルはどこですか？",
+      "answers": [
+        {
+          "text": "Where is the towel?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-beauty-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "私はリップクリームを使います。",
+      "answers": [
+        {
+          "text": "I use lip balm."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "ブラシは机の上にあります。",
+      "answers": [
+        {
+          "text": "The brush is on the desk."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "このクリームは軽いつけ心地です。",
+      "answers": [
+        {
+          "text": "This cream feels light."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "私はピンクが好きです。",
+      "answers": [
+        {
+          "text": "I like pink."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-beauty-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 1,
+      "topic": "朝の身だしなみ",
+      "japanese": "この袋には鏡が入っています。",
+      "answers": [
+        {
+          "text": "There is a mirror in this bag."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "この色を試してもいいですか？",
+      "answers": [
+        {
+          "text": "Can I try this color?"
+        },
+        {
+          "text": "May I try this shade?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-beauty-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "無香料のクリームを探しています。",
+      "answers": [
+        {
+          "text": "I'm looking for an unscented cream."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "このリップはどこで買えますか？",
+      "answers": [
+        {
+          "text": "Where can I buy this lipstick?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "これより明るい色はありますか？",
+      "answers": [
+        {
+          "text": "Do you have a lighter shade?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "私は夜にこのクリームを使います。",
+      "answers": [
+        {
+          "text": "I use this cream at night."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "ブラシを水で洗ってもいいですか？",
+      "answers": [
+        {
+          "text": "Can I wash the brush with water?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-beauty-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "この色は私には少し暗いです。",
+      "answers": [
+        {
+          "text": "This shade is a little dark for me."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-beauty-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "明日はこの口紅を使うつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to wear this lipstick tomorrow."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-beauty-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "このローションの使い方を教えてください。",
+      "answers": [
+        {
+          "text": "Please show me how to use this lotion."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-beauty-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "beauty",
+      "foundationStage": 2,
+      "topic": "お店で色や使い方をたずねる",
+      "japanese": "小さいサイズのほうが好きです。",
+      "answers": [
+        {
+          "text": "I prefer the smaller size."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "私は毎日水を飲みます。",
+      "answers": [
+        {
+          "text": "I drink water every day."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "今日は元気です。",
+      "answers": [
+        {
+          "text": "I feel well today."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "頭が痛いです。",
+      "answers": [
+        {
+          "text": "I have a headache."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "私はよく歩きます。",
+      "answers": [
+        {
+          "text": "I walk a lot."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "水はどこにありますか？",
+      "answers": [
+        {
+          "text": "Where is the water?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-health-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "足が疲れています。",
+      "answers": [
+        {
+          "text": "My legs are tired."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "私は朝ごはんを食べます。",
+      "answers": [
+        {
+          "text": "I eat breakfast."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "椅子は窓のそばにあります。",
+      "answers": [
+        {
+          "text": "The chair is by the window."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "今は少し眠いです。",
+      "answers": [
+        {
+          "text": "I feel a little sleepy now."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 1,
+      "topic": "いつもの体調や習慣",
+      "japanese": "私は夜によく眠ります。",
+      "answers": [
+        {
+          "text": "I sleep well at night."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "ここに座ってもいいですか？",
+      "answers": [
+        {
+          "text": "Can I sit here?"
+        },
+        {
+          "text": "Is it okay if I sit here?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-health-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "昨日はのどが痛かったです。",
+      "answers": [
+        {
+          "text": "My throat was sore yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "水を少しもらえますか？",
+      "answers": [
+        {
+          "text": "Can I have some water?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-health-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "今日は少し早く寝るつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to go to bed a little earlier tonight."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-health-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "体温計はどこで買えますか？",
+      "answers": [
+        {
+          "text": "Where can I buy a thermometer?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "ゆっくり歩いてもらえますか？",
+      "answers": [
+        {
+          "text": "Could you walk more slowly?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-health-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "今朝は朝食を食べませんでした。",
+      "answers": [
+        {
+          "text": "I didn't eat breakfast this morning."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-health-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "午前中に予約は取れますか？",
+      "answers": [
+        {
+          "text": "Can I make an appointment for the morning?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-health-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "今日は昨日より元気です。",
+      "answers": [
+        {
+          "text": "I feel better today than I did yesterday."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-health-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "health",
+      "foundationStage": 2,
+      "topic": "体調を伝えて助けを求める",
+      "japanese": "少し休みたいです。",
+      "answers": [
+        {
+          "text": "I'd like to rest for a bit."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "私はりんごが好きです。",
+      "answers": [
+        {
+          "text": "I like apples."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-food-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "スープは温かいです。",
+      "answers": [
+        {
+          "text": "The soup is warm."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "これは私のスプーンです。",
+      "answers": [
+        {
+          "text": "This is my spoon."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-food-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "パンはどこですか？",
+      "answers": [
+        {
+          "text": "Where is the bread?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-food-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "私は昼にごはんを食べます。",
+      "answers": [
+        {
+          "text": "I eat rice at lunchtime."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "トマトは赤いです。",
+      "answers": [
+        {
+          "text": "Tomatoes are red."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "このお茶は冷たいです。",
+      "answers": [
+        {
+          "text": "This tea is cold."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "私は卵を二つ持っています。",
+      "answers": [
+        {
+          "text": "I have two eggs."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "レモンが一つあります。",
+      "answers": [
+        {
+          "text": "There is a lemon."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 1,
+      "topic": "身近な食べ物と食事",
+      "japanese": "チーズは冷蔵庫にあります。",
+      "answers": [
+        {
+          "text": "The cheese is in the fridge."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "水を一杯ください。",
+      "answers": [
+        {
+          "text": "I'd like a glass of water, please."
+        },
+        {
+          "text": "A glass of water, please."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "このスープに牛乳は入っていますか？",
+      "answers": [
+        {
+          "text": "Does this soup contain milk?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "ここで昼ごはんを食べてもいいですか？",
+      "answers": [
+        {
+          "text": "Can we have lunch here?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "窓側の席はありますか？",
+      "answers": [
+        {
+          "text": "Do you have a table by the window?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "玉ねぎを二つ切ってください。",
+      "answers": [
+        {
+          "text": "Please chop two onions."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-food-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "私は昨夜パスタを作りました。",
+      "answers": [
+        {
+          "text": "I made pasta last night."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-food-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "もう少し塩を入れてもいいですか？",
+      "answers": [
+        {
+          "text": "Can I add a little more salt?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-food-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "今日は魚を焼くつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to grill fish today."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-food-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "デザートを持ち帰れますか？",
+      "answers": [
+        {
+          "text": "Can I take the dessert to go?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-food-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "food",
+      "foundationStage": 2,
+      "topic": "料理の手順や注文",
+      "japanese": "このケーキはあのケーキより甘いです。",
+      "answers": [
+        {
+          "text": "This cake is sweeter than that one."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-fashion-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "このシャツは白いです。",
+      "answers": [
+        {
+          "text": "This shirt is white."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "私は黒い靴を持っています。",
+      "answers": [
+        {
+          "text": "I have black shoes."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "これは私の帽子です。",
+      "answers": [
+        {
+          "text": "This is my hat."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-fashion-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "靴下はどこですか？",
+      "answers": [
+        {
+          "text": "Where are the socks?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-fashion-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "私のコートは長いです。",
+      "answers": [
+        {
+          "text": "My coat is long."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "この靴は軽いです。",
+      "answers": [
+        {
+          "text": "These shoes are light."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "私は青い服が好きです。",
+      "answers": [
+        {
+          "text": "I like blue clothes."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-fashion-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "これは小さなバッグです。",
+      "answers": [
+        {
+          "text": "This is a small bag."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-fashion-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "このスカーフは柔らかいです。",
+      "answers": [
+        {
+          "text": "This scarf is soft."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 1,
+      "topic": "服や色を短く伝える",
+      "japanese": "私はよくジーンズをはきます。",
+      "answers": [
+        {
+          "text": "I often wear jeans."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "このシャツを試着してもいいですか？",
+      "answers": [
+        {
+          "text": "Can I try on this shirt?"
+        },
+        {
+          "text": "May I try this shirt on?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-fashion-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "これより大きいサイズはありますか？",
+      "answers": [
+        {
+          "text": "Do you have a larger size?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "試着室はどちらですか？",
+      "answers": [
+        {
+          "text": "Where is the fitting room?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-fashion-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "明日はこのジャケットを着るつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to wear this jacket tomorrow."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-fashion-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "この靴は少しきついです。",
+      "answers": [
+        {
+          "text": "These shoes are a little tight."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "この帽子は私のコートに合いますか？",
+      "answers": [
+        {
+          "text": "Does this hat go with my coat?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "私は昨日スカーフを買いました。",
+      "answers": [
+        {
+          "text": "I bought a scarf yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "このズボンを家で洗えますか？",
+      "answers": [
+        {
+          "text": "Can I wash these pants at home?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-fashion-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "このバッグのほうが軽いです。",
+      "answers": [
+        {
+          "text": "This bag is lighter."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-fashion-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "fashion",
+      "foundationStage": 2,
+      "topic": "試着やサイズをたずねる",
+      "japanese": "別の色を見せてもらえますか？",
+      "answers": [
+        {
+          "text": "Can you show me another color?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-entertainment-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "私は映画が好きです。",
+      "answers": [
+        {
+          "text": "I like movies."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-entertainment-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "その歌は短いです。",
+      "answers": [
+        {
+          "text": "The song is short."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-entertainment-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "私は毎週テレビを見ます。",
+      "answers": [
+        {
+          "text": "I watch TV every week."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-entertainment-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "ポスターは壁にあります。",
+      "answers": [
+        {
+          "text": "The poster is on the wall."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-entertainment-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "これは私のチケットです。",
+      "answers": [
+        {
+          "text": "This is my ticket."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-entertainment-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "今日は映画を見ます。",
+      "answers": [
+        {
+          "text": "I'm watching a movie today."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-entertainment-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "席はどこですか？",
+      "answers": [
+        {
+          "text": "Where is my seat?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-entertainment-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "私はこの俳優が好きです。",
+      "answers": [
+        {
+          "text": "I like this actor."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-entertainment-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "劇場は大きいです。",
+      "answers": [
+        {
+          "text": "The theater is big."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-entertainment-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 1,
+      "topic": "好きな作品や楽しみ",
+      "japanese": "この音楽は静かです。",
+      "answers": [
+        {
+          "text": "This music is quiet."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-entertainment-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "映画は何時に始まりますか？",
+      "answers": [
+        {
+          "text": "What time does the movie start?"
+        },
+        {
+          "text": "When does the movie start?"
+        }
+      ],
+      "note": "時刻を聞くときは What time を文の最初に置きます。"
+    },
+    {
+      "id": "foundation-entertainment-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "チケットを二枚買えますか？",
+      "answers": [
+        {
+          "text": "Can I buy two tickets?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-entertainment-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "この席に座ってもいいですか？",
+      "answers": [
+        {
+          "text": "Can I sit in this seat?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-entertainment-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "私は昨夜その映画を見ました。",
+      "answers": [
+        {
+          "text": "I watched that movie last night."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-entertainment-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "週末にライブへ行くつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to a concert this weekend."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-entertainment-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "その映画は家で見られますか？",
+      "answers": [
+        {
+          "text": "Can I watch the movie at home?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-entertainment-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "もう少し音を小さくできますか？",
+      "answers": [
+        {
+          "text": "Can you turn the sound down a little?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-entertainment-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "前の曲よりこの曲のほうが好きです。",
+      "answers": [
+        {
+          "text": "I like this song more than the last one."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-entertainment-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "映画館の前で会いましょう。",
+      "answers": [
+        {
+          "text": "Let's meet in front of the theater."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-entertainment-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "entertainment",
+      "foundationStage": 2,
+      "topic": "上映時刻や楽しみ方",
+      "japanese": "窓口でチケットを受け取れますか？",
+      "answers": [
+        {
+          "text": "Can I pick up my ticket at the box office?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-lifestyle-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "私は朝に窓を開けます。",
+      "answers": [
+        {
+          "text": "I open the window in the morning."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "鍵は机の上にあります。",
+      "answers": [
+        {
+          "text": "The keys are on the desk."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "これは私の傘です。",
+      "answers": [
+        {
+          "text": "This is my umbrella."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-lifestyle-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "この部屋は明るいです。",
+      "answers": [
+        {
+          "text": "This room is bright."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "ごみ箱はどこですか？",
+      "answers": [
+        {
+          "text": "Where is the trash can?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-lifestyle-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "私は日曜日にそうじをします。",
+      "answers": [
+        {
+          "text": "I clean on Sundays."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "時計は壁にあります。",
+      "answers": [
+        {
+          "text": "The clock is on the wall."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "玄関は静かです。",
+      "answers": [
+        {
+          "text": "The entrance is quiet."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "私は植物に水をやります。",
+      "answers": [
+        {
+          "text": "I water the plants."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 1,
+      "topic": "家と毎日の習慣",
+      "japanese": "この椅子は古いです。",
+      "answers": [
+        {
+          "text": "This chair is old."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "窓を閉めてもらえますか？",
+      "answers": [
+        {
+          "text": "Can you close the window?"
+        },
+        {
+          "text": "Could you close the window?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-lifestyle-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "ごみは何曜日に出せますか？",
+      "answers": [
+        {
+          "text": "What day can we put out the trash?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "昨日、洗濯をしました。",
+      "answers": [
+        {
+          "text": "I did the laundry yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "午後に掃除機をかけるつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to vacuum in the afternoon."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-lifestyle-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "玄関に傘を置いてもいいですか？",
+      "answers": [
+        {
+          "text": "Can I leave my umbrella by the door?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-lifestyle-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "この植物にはどのくらいの頻度で水をやりますか？",
+      "answers": [
+        {
+          "text": "How often do you water this plant?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-lifestyle-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "この棚はあの棚より低いです。",
+      "answers": [
+        {
+          "text": "This shelf is lower than that one."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-lifestyle-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "この電気を消してください。",
+      "answers": [
+        {
+          "text": "Please turn off this light."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-lifestyle-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "タオルをもう一枚取ってもらえますか？",
+      "answers": [
+        {
+          "text": "Can you get me another towel?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-lifestyle-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "lifestyle",
+      "foundationStage": 2,
+      "topic": "家で頼んだり予定を伝えたりする",
+      "japanese": "夕食のあとで皿を洗います。",
+      "answers": [
+        {
+          "text": "I'll wash the dishes after dinner."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "赤ちゃんは寝ています。",
+      "answers": [
+        {
+          "text": "The baby is sleeping."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "くつはドアの近くにあります。",
+      "answers": [
+        {
+          "text": "The shoes are near the door."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "これは小さな靴下です。",
+      "answers": [
+        {
+          "text": "This is a small sock."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-parenting-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "子どもたちは今、公園にいます。",
+      "answers": [
+        {
+          "text": "The children are at the park now."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "赤ちゃんはおなかがすいています。",
+      "answers": [
+        {
+          "text": "The baby is hungry."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "私は毎晩絵本を読みます。",
+      "answers": [
+        {
+          "text": "I read a picture book every night."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "おもちゃはどこですか？",
+      "answers": [
+        {
+          "text": "Where is the toy?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-parenting-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "この毛布は温かいです。",
+      "answers": [
+        {
+          "text": "This blanket is warm."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "子どもは牛乳を飲みます。",
+      "answers": [
+        {
+          "text": "My child drinks milk."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 1,
+      "topic": "子どもの持ち物と日常",
+      "japanese": "私たちは手を洗います。",
+      "answers": [
+        {
+          "text": "We wash our hands."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "お迎えは何時ですか？",
+      "answers": [
+        {
+          "text": "What time is pickup?"
+        },
+        {
+          "text": "When should I pick my child up?"
+        }
+      ],
+      "note": "時刻を聞くときは What time を文の最初に置きます。"
+    },
+    {
+      "id": "foundation-parenting-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "もう一度その絵本を読んでくれますか？",
+      "answers": [
+        {
+          "text": "Can you read that picture book again?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-parenting-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "子どもは昼食のあとで昼寝をしました。",
+      "answers": [
+        {
+          "text": "My child took a nap after lunch."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "明日は公園へ行くつもりです。",
+      "answers": [
+        {
+          "text": "We're going to the park tomorrow."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-parenting-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "ここにベビーカーを置いてもいいですか？",
+      "answers": [
+        {
+          "text": "Can I leave the stroller here?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-parenting-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "赤ちゃんの靴下を持ってきてください。",
+      "answers": [
+        {
+          "text": "Please bring the baby's socks."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-parenting-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "この上着は子どもには少し大きいです。",
+      "answers": [
+        {
+          "text": "This jacket is a little big for my child."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-parenting-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "この近くにおむつを替える場所はありますか？",
+      "answers": [
+        {
+          "text": "Is there a place to change diapers near here?"
+        }
+      ],
+      "note": "Is there ...? で、物や場所があるかを尋ねます。"
+    },
+    {
+      "id": "foundation-parenting-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "今日はいつもより早く迎えに行きます。",
+      "answers": [
+        {
+          "text": "I'll pick up my child earlier than usual today."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-parenting-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "parenting",
+      "foundationStage": 2,
+      "topic": "お迎えやお世話の予定",
+      "japanese": "もう少しゆっくり話してくれますか？",
+      "answers": [
+        {
+          "text": "Can you speak a little more slowly?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-learning-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "私は本を読みます。",
+      "answers": [
+        {
+          "text": "I read books."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "これは私のノートです。",
+      "answers": [
+        {
+          "text": "This is my notebook."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-learning-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "鉛筆は机の下にあります。",
+      "answers": [
+        {
+          "text": "The pencil is under the desk."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "この本は重いです。",
+      "answers": [
+        {
+          "text": "This book is heavy."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "今日は英語を勉強します。",
+      "answers": [
+        {
+          "text": "I'm studying English today."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "辞書はどこですか？",
+      "answers": [
+        {
+          "text": "Where is the dictionary?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-learning-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "私は朝に勉強します。",
+      "answers": [
+        {
+          "text": "I study in the morning."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "これはむずかしい問題です。",
+      "answers": [
+        {
+          "text": "This is a difficult question."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-learning-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "私はペンを三本持っています。",
+      "answers": [
+        {
+          "text": "I have three pens."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 1,
+      "topic": "身近な勉強道具と行動",
+      "japanese": "図書館は静かです。",
+      "answers": [
+        {
+          "text": "The library is quiet."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "もう一度言ってもらえますか？",
+      "answers": [
+        {
+          "text": "Can you say that again?"
+        },
+        {
+          "text": "Could you say that again?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-learning-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "この単語はどう発音しますか？",
+      "answers": [
+        {
+          "text": "How do you pronounce this word?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "この辞書を借りてもいいですか？",
+      "answers": [
+        {
+          "text": "Can I borrow this dictionary?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-learning-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "昨日は英語を一時間勉強しました。",
+      "answers": [
+        {
+          "text": "I studied English for an hour yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "来週、その試験を受けるつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to take the exam next week."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-learning-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "練習問題は何ページにありますか？",
+      "answers": [
+        {
+          "text": "What page are the exercises on?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-learning-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "ゆっくり読んでください。",
+      "answers": [
+        {
+          "text": "Please read it slowly."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-learning-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "この問題は前の問題よりやさしいです。",
+      "answers": [
+        {
+          "text": "This question is easier than the last one."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-learning-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "授業の前にこのページを読んでください。",
+      "answers": [
+        {
+          "text": "Please read this page before class."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-learning-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "learning",
+      "foundationStage": 2,
+      "topic": "勉強中に質問や相談をする",
+      "japanese": "放課後に一緒に勉強しませんか？",
+      "answers": [
+        {
+          "text": "Do you want to study together after school?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "あなたに会えてうれしいです。",
+      "answers": [
+        {
+          "text": "I'm happy to see you."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "これはあなたへのカードです。",
+      "answers": [
+        {
+          "text": "This card is for you."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "私は花が好きです。",
+      "answers": [
+        {
+          "text": "I like flowers."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-relationships-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "私たちは友達です。",
+      "answers": [
+        {
+          "text": "We are friends."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "彼はいつも親切です。",
+      "answers": [
+        {
+          "text": "He is always kind."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "時計はテーブルの上にあります。",
+      "answers": [
+        {
+          "text": "The watch is on the table."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "今日はいい日です。",
+      "answers": [
+        {
+          "text": "Today is a good day."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "これは小さな贈り物です。",
+      "answers": [
+        {
+          "text": "This is a small gift."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-relationships-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "彼は家にいます。",
+      "answers": [
+        {
+          "text": "He is at home."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 1,
+      "topic": "身近な人や気持ち",
+      "japanese": "私はときどき手紙を書きます。",
+      "answers": [
+        {
+          "text": "I sometimes write letters."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "土曜日に会えますか？",
+      "answers": [
+        {
+          "text": "Can we meet on Saturday?"
+        },
+        {
+          "text": "Are you free to meet on Saturday?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "一緒にコーヒーを飲みませんか？",
+      "answers": [
+        {
+          "text": "Would you like to have coffee with me?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "昨日は手伝ってくれてありがとう。",
+      "answers": [
+        {
+          "text": "Thanks for your help yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "六時に駅で会いましょう。",
+      "answers": [
+        {
+          "text": "Let's meet at the station at six."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "今夜は電話してもいいですか？",
+      "answers": [
+        {
+          "text": "Can I call you tonight?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-relationships-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "今日は少し遅れます。",
+      "answers": [
+        {
+          "text": "I'll be a little late today."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "そのカードをもらってうれしかったです。",
+      "answers": [
+        {
+          "text": "I was happy to get the card."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "これはあなたのために選びました。",
+      "answers": [
+        {
+          "text": "I picked this for you."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "誕生日に何がほしいですか？",
+      "answers": [
+        {
+          "text": "What would you like for your birthday?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-relationships-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "relationships",
+      "foundationStage": 2,
+      "topic": "誘ったりお礼を伝えたりする",
+      "japanese": "今度は私が夕食を作ります。",
+      "answers": [
+        {
+          "text": "I'll make dinner next time."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "私には犬がいます。",
+      "answers": [
+        {
+          "text": "I have a dog."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "猫はソファの上にいます。",
+      "answers": [
+        {
+          "text": "The cat is on the sofa."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "この犬は小さいです。",
+      "answers": [
+        {
+          "text": "This dog is small."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "えさはどこですか？",
+      "answers": [
+        {
+          "text": "Where is the pet food?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-pets-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "私は毎朝犬と散歩します。",
+      "answers": [
+        {
+          "text": "I walk my dog every morning."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "うちの猫はよく寝ます。",
+      "answers": [
+        {
+          "text": "My cat sleeps a lot."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "このボールは犬用です。",
+      "answers": [
+        {
+          "text": "This ball is for the dog."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "鳥は水を飲んでいます。",
+      "answers": [
+        {
+          "text": "The bird is drinking water."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "その犬はおなかがすいています。",
+      "answers": [
+        {
+          "text": "The dog is hungry."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 1,
+      "topic": "ペットの様子や持ち物",
+      "japanese": "ケージは窓のそばにあります。",
+      "answers": [
+        {
+          "text": "The cage is by the window."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "犬を外に連れて行ってもいいですか？",
+      "answers": [
+        {
+          "text": "Can I take the dog outside?"
+        },
+        {
+          "text": "Is it okay to take the dog outside?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-pets-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "猫に水をあげてもらえますか？",
+      "answers": [
+        {
+          "text": "Can you give the cat some water?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-pets-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "公園で犬と遊びました。",
+      "answers": [
+        {
+          "text": "I played with my dog in the park."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "この近くに動物病院はありますか？",
+      "answers": [
+        {
+          "text": "Is there a vet near here?"
+        }
+      ],
+      "note": "Is there ...? で、物や場所があるかを尋ねます。"
+    },
+    {
+      "id": "foundation-pets-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "うちの犬は猫より大きいです。",
+      "answers": [
+        {
+          "text": "My dog is bigger than my cat."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-pets-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "今夜は犬の毛をとかすつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to brush the dog tonight."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-pets-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "散歩の前にリードをつけてください。",
+      "answers": [
+        {
+          "text": "Please put the leash on before the walk."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-pets-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "犬は何時にごはんを食べますか？",
+      "answers": [
+        {
+          "text": "What time does the dog eat?"
+        }
+      ],
+      "note": "時刻を聞くときは What time を文の最初に置きます。"
+    },
+    {
+      "id": "foundation-pets-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "このベッドは猫には少し大きいです。",
+      "answers": [
+        {
+          "text": "This bed is a little big for the cat."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-pets-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "pets",
+      "foundationStage": 2,
+      "topic": "散歩や世話の予定",
+      "japanese": "夕食のあとで鳥にえさをあげます。",
+      "answers": [
+        {
+          "text": "I'll feed the bird after dinner."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "私はゲームが好きです。",
+      "answers": [
+        {
+          "text": "I like games."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-games-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "このゲームは簡単です。",
+      "answers": [
+        {
+          "text": "This game is easy."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "これは私のコントローラーです。",
+      "answers": [
+        {
+          "text": "This is my controller."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-games-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "私は週末にゲームをします。",
+      "answers": [
+        {
+          "text": "I play video games on weekends."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "私のキャラクターは速いです。",
+      "answers": [
+        {
+          "text": "My character is fast."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "画面はどこですか？",
+      "answers": [
+        {
+          "text": "Where is the screen?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-games-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "このアニメはおもしろいです。",
+      "answers": [
+        {
+          "text": "This anime is fun."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "私はそのキャラクターが好きです。",
+      "answers": [
+        {
+          "text": "I like that character."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-games-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "私は今、ゲームをしています。",
+      "answers": [
+        {
+          "text": "I'm playing a game now."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 1,
+      "topic": "好きなゲームやキャラクター",
+      "japanese": "コントローラーは箱の中にあります。",
+      "answers": [
+        {
+          "text": "The controller is in the box."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "このゲームは二人で遊べますか？",
+      "answers": [
+        {
+          "text": "Can two people play this game?"
+        },
+        {
+          "text": "Is this a two-player game?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "このボタンを押してください。",
+      "answers": [
+        {
+          "text": "Please press this button."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-games-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "昨夜、このステージをクリアしました。",
+      "answers": [
+        {
+          "text": "I beat this level last night."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "これより簡単なステージはありますか？",
+      "answers": [
+        {
+          "text": "Is there an easier level?"
+        }
+      ],
+      "note": "Is there ...? で、物や場所があるかを尋ねます。"
+    },
+    {
+      "id": "foundation-games-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "ここでゲームを保存できますか？",
+      "answers": [
+        {
+          "text": "Can I save the game here?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-games-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "日曜日にそのアニメを見るつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to watch that anime on Sunday."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-games-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "もう一度遊びませんか？",
+      "answers": [
+        {
+          "text": "Do you want to play again?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "このキャラクターは前より速いです。",
+      "answers": [
+        {
+          "text": "This character is faster than before."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-games-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "どのボタンでジャンプしますか？",
+      "answers": [
+        {
+          "text": "Which button makes me jump?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-games-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "games",
+      "foundationStage": 2,
+      "topic": "ルールや遊び方をたずねる",
+      "japanese": "新しいコントローラーを使ってもいいですか？",
+      "answers": [
+        {
+          "text": "Can I use the new controller?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-business-1-01",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "これは私の机です。",
+      "answers": [
+        {
+          "text": "This is my desk."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-business-1-02",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "会社は駅の近くにあります。",
+      "answers": [
+        {
+          "text": "The office is near the station."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-business-1-03",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "私は毎朝メールを読みます。",
+      "answers": [
+        {
+          "text": "I read my email every morning."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-business-1-04",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "この書類は重要です。",
+      "answers": [
+        {
+          "text": "This document is important."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-business-1-05",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "会議室はどこですか？",
+      "answers": [
+        {
+          "text": "Where is the meeting room?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-business-1-06",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "私は今日は家にいます。",
+      "answers": [
+        {
+          "text": "I'm at home today."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-business-1-07",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "私たちは同じチームです。",
+      "answers": [
+        {
+          "text": "We're on the same team."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-business-1-08",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "その書類は机の上にあります。",
+      "answers": [
+        {
+          "text": "The document is on the desk."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-business-1-09",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "私は九時に仕事を始めます。",
+      "answers": [
+        {
+          "text": "I start work at nine."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-business-1-10",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 1,
+      "topic": "職場やいつもの仕事",
+      "japanese": "午後に会議があります。",
+      "answers": [
+        {
+          "text": "We have a meeting this afternoon."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-business-2-01",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "会議は何時に始まりますか？",
+      "answers": [
+        {
+          "text": "What time does the meeting start?"
+        },
+        {
+          "text": "When does the meeting start?"
+        }
+      ],
+      "note": "時刻を聞くときは What time を文の最初に置きます。"
+    },
+    {
+      "id": "foundation-business-2-02",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "そのファイルを送ってもらえますか？",
+      "answers": [
+        {
+          "text": "Can you send me the file?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-business-2-03",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "私は昨日その報告書を読みました。",
+      "answers": [
+        {
+          "text": "I read the report yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-business-2-04",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "明日は家で仕事をするつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to work from home tomorrow."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-business-2-05",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "午後に電話してもいいですか？",
+      "answers": [
+        {
+          "text": "Can I call you this afternoon?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-business-2-06",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "このメールに返信してください。",
+      "answers": [
+        {
+          "text": "Please reply to this email."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-business-2-07",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "今日の会議は昨日より短かったです。",
+      "answers": [
+        {
+          "text": "Today's meeting was shorter than yesterday's."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-business-2-08",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "会議の前にメモを読んでください。",
+      "answers": [
+        {
+          "text": "Please read the notes before the meeting."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-business-2-09",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "ここに名前を書いてもいいですか？",
+      "answers": [
+        {
+          "text": "Can I write my name here?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-business-2-10",
+      "level": "初級",
+      "scene": "仕事",
+      "category": "business",
+      "foundationStage": 2,
+      "topic": "予定や作業を短く伝える",
+      "japanese": "あとで予定を確認します。",
+      "answers": [
+        {
+          "text": "I'll check my schedule later."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-1-01",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "バス停はどこですか？",
+      "answers": [
+        {
+          "text": "Where is the bus stop?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-travel-1-02",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "これは私の切符です。",
+      "answers": [
+        {
+          "text": "This is my ticket."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-travel-1-03",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "ホテルは近いです。",
+      "answers": [
+        {
+          "text": "The hotel is nearby."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-1-04",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "私はバスに乗ります。",
+      "answers": [
+        {
+          "text": "I take the bus."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-1-05",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "出口はあちらです。",
+      "answers": [
+        {
+          "text": "The exit is over there."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-1-06",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "その電車は速いです。",
+      "answers": [
+        {
+          "text": "The train is fast."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-1-07",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "旅行かばんは部屋にあります。",
+      "answers": [
+        {
+          "text": "The suitcase is in the room."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-1-08",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "この地図は小さいです。",
+      "answers": [
+        {
+          "text": "This map is small."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-1-09",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "私は窓側の席が好きです。",
+      "answers": [
+        {
+          "text": "I like window seats."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-travel-1-10",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 1,
+      "topic": "短い一文で場所をたずねる",
+      "japanese": "私たちは空港にいます。",
+      "answers": [
+        {
+          "text": "We are at the airport."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-2-01",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "駅まで歩けますか？",
+      "answers": [
+        {
+          "text": "Can I walk to the station?"
+        },
+        {
+          "text": "Is it possible to walk to the station?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-travel-2-02",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "このバスは博物館に行きますか？",
+      "answers": [
+        {
+          "text": "Does this bus go to the museum?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-2-03",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "切符はどこで買えますか？",
+      "answers": [
+        {
+          "text": "Where can I buy a ticket?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-2-04",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "次の電車は何時に出ますか？",
+      "answers": [
+        {
+          "text": "What time does the next train leave?"
+        }
+      ],
+      "note": "時刻を聞くときは What time を文の最初に置きます。"
+    },
+    {
+      "id": "foundation-travel-2-05",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "この庭で写真を撮ってもいいですか？",
+      "answers": [
+        {
+          "text": "Can I take a picture in this garden?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-travel-2-06",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "私は昨日京都に着きました。",
+      "answers": [
+        {
+          "text": "I arrived in Kyoto yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-travel-2-07",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "明日は博物館へ行くつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to visit the museum tomorrow."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-travel-2-08",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "ホテルまでの道を教えてもらえますか？",
+      "answers": [
+        {
+          "text": "Can you show me the way to the hotel?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-travel-2-09",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "ここの駅はあの駅より大きいです。",
+      "answers": [
+        {
+          "text": "This station is bigger than that one."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-travel-2-10",
+      "level": "初級",
+      "scene": "旅行",
+      "category": "travel",
+      "foundationStage": 2,
+      "topic": "助動詞を使って行き方をたずねる",
+      "japanese": "駅の前で待っていてください。",
+      "answers": [
+        {
+          "text": "Please wait in front of the station."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-cars-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "私の車は白いです。",
+      "answers": [
+        {
+          "text": "My car is white."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-cars-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "鍵はここにあります。",
+      "answers": [
+        {
+          "text": "The keys are here."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-cars-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "この道は広いです。",
+      "answers": [
+        {
+          "text": "This road is wide."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-cars-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "車は家の前にあります。",
+      "answers": [
+        {
+          "text": "The car is in front of the house."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-cars-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "私の車にはドアが四つあります。",
+      "answers": [
+        {
+          "text": "My car has four doors."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-cars-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "この車は古いです。",
+      "answers": [
+        {
+          "text": "This car is old."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-cars-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "私は毎日車を運転します。",
+      "answers": [
+        {
+          "text": "I drive every day."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-cars-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "駐車場はどこですか？",
+      "answers": [
+        {
+          "text": "Where is the parking lot?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-cars-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "道は右に曲がっています。",
+      "answers": [
+        {
+          "text": "The road curves to the right."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-cars-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 1,
+      "topic": "車の色や場所を伝える",
+      "japanese": "これは私の車ではありません。",
+      "answers": [
+        {
+          "text": "This is not my car."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-cars-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "ここに駐車してもいいですか？",
+      "answers": [
+        {
+          "text": "Can I park here?"
+        },
+        {
+          "text": "Is it okay to park here?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-cars-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "次の角を右に曲がってください。",
+      "answers": [
+        {
+          "text": "Please turn right at the next corner."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-cars-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "近くにガソリンスタンドはありますか？",
+      "answers": [
+        {
+          "text": "Is there a gas station nearby?"
+        }
+      ],
+      "note": "Is there ...? で、物や場所があるかを尋ねます。"
+    },
+    {
+      "id": "foundation-cars-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "私は昨日車を洗いました。",
+      "answers": [
+        {
+          "text": "I washed the car yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-cars-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "今日はゆっくり運転するつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to drive slowly today."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-cars-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "この道はあの道より狭いです。",
+      "answers": [
+        {
+          "text": "This road is narrower than that one."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-cars-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "この車を借りてもいいですか？",
+      "answers": [
+        {
+          "text": "Can I borrow this car?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-cars-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "駐車場は何時に閉まりますか？",
+      "answers": [
+        {
+          "text": "What time does the parking lot close?"
+        }
+      ],
+      "note": "時刻を聞くときは What time を文の最初に置きます。"
+    },
+    {
+      "id": "foundation-cars-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "出発の前にシートベルトをしめてください。",
+      "answers": [
+        {
+          "text": "Please fasten your seat belt before departure."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-cars-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "cars",
+      "foundationStage": 2,
+      "topic": "駐車や行き先をたずねる",
+      "japanese": "この道で駅に行けますか？",
+      "answers": [
+        {
+          "text": "Can I get to the station on this road?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-gadgets-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "これは私のスマートフォンです。",
+      "answers": [
+        {
+          "text": "This is my smartphone."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-gadgets-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "充電器は机の上にあります。",
+      "answers": [
+        {
+          "text": "The charger is on the desk."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-gadgets-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "この画面は明るいです。",
+      "answers": [
+        {
+          "text": "This screen is bright."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-gadgets-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "私は毎日パソコンを使います。",
+      "answers": [
+        {
+          "text": "I use a computer every day."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-gadgets-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "リモコンはどこですか？",
+      "answers": [
+        {
+          "text": "Where is the remote?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-gadgets-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "このケーブルは短いです。",
+      "answers": [
+        {
+          "text": "This cable is short."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-gadgets-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "スマートフォンはかばんに入っています。",
+      "answers": [
+        {
+          "text": "The phone is in the bag."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-gadgets-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "私はこのカメラが好きです。",
+      "answers": [
+        {
+          "text": "I like this camera."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-gadgets-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "このヘッドホンは軽いです。",
+      "answers": [
+        {
+          "text": "These headphones are light."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-gadgets-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 1,
+      "topic": "身近な機器とその置き場所",
+      "japanese": "私はタブレットを持っています。",
+      "answers": [
+        {
+          "text": "I have a tablet."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-gadgets-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "ここでスマートフォンを充電できますか？",
+      "answers": [
+        {
+          "text": "Can I charge my phone here?"
+        },
+        {
+          "text": "Is it okay to charge my phone here?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-gadgets-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "画面を少し明るくしてください。",
+      "answers": [
+        {
+          "text": "Please make the screen a little brighter."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-gadgets-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "昨日、新しいケーブルを買いました。",
+      "answers": [
+        {
+          "text": "I bought a new cable yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-gadgets-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "このボタンで電源が入りますか？",
+      "answers": [
+        {
+          "text": "Does this button turn it on?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-gadgets-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "その充電器を借りてもいいですか？",
+      "answers": [
+        {
+          "text": "Can I borrow that charger?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-gadgets-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "明日は新しいカメラを使うつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to use my new camera tomorrow."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-gadgets-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "この端末はあの端末より軽いです。",
+      "answers": [
+        {
+          "text": "This device is lighter than that one."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-gadgets-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "この部屋でWi-Fiは使えますか？",
+      "answers": [
+        {
+          "text": "Can I use Wi-Fi in this room?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-gadgets-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "音量を下げてもらえますか？",
+      "answers": [
+        {
+          "text": "Can you turn down the volume?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-gadgets-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "gadgets",
+      "foundationStage": 2,
+      "topic": "機器を使うために頼んだり聞いたりする",
+      "japanese": "このファイルを開く方法を教えてください。",
+      "answers": [
+        {
+          "text": "Please show me how to open this file."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-sports-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "私はテニスが好きです。",
+      "answers": [
+        {
+          "text": "I like tennis."
+        }
+      ],
+      "note": "I like のあとに、好きな物や活動を置きます。"
+    },
+    {
+      "id": "foundation-sports-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "これは私のボールです。",
+      "answers": [
+        {
+          "text": "This is my ball."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-sports-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "私たちは公園で走ります。",
+      "answers": [
+        {
+          "text": "We run in the park."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-sports-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "チームは強いです。",
+      "answers": [
+        {
+          "text": "The team is strong."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-sports-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "ラケットはどこですか？",
+      "answers": [
+        {
+          "text": "Where is the racket?"
+        }
+      ],
+      "note": "場所を聞くときは Where を文の最初に置き、その次に be 動詞、主語を続けます。"
+    },
+    {
+      "id": "foundation-sports-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "私は週に一度泳ぎます。",
+      "answers": [
+        {
+          "text": "I swim once a week."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-sports-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "今日の試合は短いです。",
+      "answers": [
+        {
+          "text": "Today's game is short."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-sports-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "この靴にはひもがあります。",
+      "answers": [
+        {
+          "text": "These shoes have laces."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-sports-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "彼らは今、練習中です。",
+      "answers": [
+        {
+          "text": "They are practicing now."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-sports-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 1,
+      "topic": "好きな運動と身近な道具",
+      "japanese": "水筒はベンチにあります。",
+      "answers": [
+        {
+          "text": "The water bottle is on the bench."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-sports-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "ここで走ってもいいですか？",
+      "answers": [
+        {
+          "text": "Can I run here?"
+        },
+        {
+          "text": "Is it okay to run here?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-sports-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "試合は何時に始まりますか？",
+      "answers": [
+        {
+          "text": "What time does the game start?"
+        }
+      ],
+      "note": "時刻を聞くときは What time を文の最初に置きます。"
+    },
+    {
+      "id": "foundation-sports-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "昨日、公園でテニスをしました。",
+      "answers": [
+        {
+          "text": "I played tennis in the park yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-sports-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "明日は朝に走るつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to run tomorrow morning."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-sports-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "ボールを取ってもらえますか？",
+      "answers": [
+        {
+          "text": "Can you get the ball for me?"
+        }
+      ],
+      "note": "Can you / Could you + 動詞の原形 で相手に依頼できます。"
+    },
+    {
+      "id": "foundation-sports-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "練習のあとで水を飲んでください。",
+      "answers": [
+        {
+          "text": "Please drink some water after practice."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    },
+    {
+      "id": "foundation-sports-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "今日は昨日より速く走れました。",
+      "answers": [
+        {
+          "text": "I ran faster today than I did yesterday."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-sports-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "この近くにプールはありますか？",
+      "answers": [
+        {
+          "text": "Is there a pool near here?"
+        }
+      ],
+      "note": "Is there ...? で、物や場所があるかを尋ねます。"
+    },
+    {
+      "id": "foundation-sports-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "一緒に練習してもいいですか？",
+      "answers": [
+        {
+          "text": "Can I practice with you?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-sports-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "sports",
+      "foundationStage": 2,
+      "topic": "練習や試合の予定を話す",
+      "japanese": "今日はもう一試合あります。",
+      "answers": [
+        {
+          "text": "We have one more game today."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-1-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "これは私の財布です。",
+      "answers": [
+        {
+          "text": "This is my wallet."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-money-1-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "小銭はポケットにあります。",
+      "answers": [
+        {
+          "text": "The coins are in my pocket."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-1-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "これは百円です。",
+      "answers": [
+        {
+          "text": "This is one hundred yen."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-money-1-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "このかばんは高いです。",
+      "answers": [
+        {
+          "text": "This bag is expensive."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-1-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "私は毎月お金を貯めます。",
+      "answers": [
+        {
+          "text": "I save money every month."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-1-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "銀行は駅の近くにあります。",
+      "answers": [
+        {
+          "text": "The bank is near the station."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-1-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "このりんごはいくらですか？",
+      "answers": [
+        {
+          "text": "How much is this apple?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-1-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "私は現金を持っています。",
+      "answers": [
+        {
+          "text": "I have cash."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-1-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "これはレシートです。",
+      "answers": [
+        {
+          "text": "This is a receipt."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-money-1-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 1,
+      "topic": "値段や身近な持ち物",
+      "japanese": "その店は安いです。",
+      "answers": [
+        {
+          "text": "That store has low prices."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-2-01",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "カードで払えますか？",
+      "answers": [
+        {
+          "text": "Can I pay by card?"
+        },
+        {
+          "text": "Can I use a card?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-money-2-02",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "このくつはいくらですか？",
+      "answers": [
+        {
+          "text": "How much do these shoes cost?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-2-03",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "昨日、銀行に行きました。",
+      "answers": [
+        {
+          "text": "I went to the bank yesterday."
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-2-04",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "来月はもう少しお金を貯めるつもりです。",
+      "answers": [
+        {
+          "text": "I'm going to save a little more money next month."
+        }
+      ],
+      "note": "be going to + 動詞の原形 で、予定していることを伝えます。"
+    },
+    {
+      "id": "foundation-money-2-05",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "レシートをもらえますか？",
+      "answers": [
+        {
+          "text": "Can I get a receipt?"
+        }
+      ],
+      "note": "Can I + 動詞の原形 で「〜できますか」「〜してもいいですか」と聞けます。"
+    },
+    {
+      "id": "foundation-money-2-06",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "この近くにATMはありますか？",
+      "answers": [
+        {
+          "text": "Is there an ATM near here?"
+        }
+      ],
+      "note": "Is there ...? で、物や場所があるかを尋ねます。"
+    },
+    {
+      "id": "foundation-money-2-07",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "この店のほうがあの店より安いです。",
+      "answers": [
+        {
+          "text": "Prices are lower at this store than at that one."
+        }
+      ],
+      "note": "than のあとに、比較する相手や基準を置きます。"
+    },
+    {
+      "id": "foundation-money-2-08",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "会計を別々にしてもらえますか？",
+      "answers": [
+        {
+          "text": "Can we pay separately?"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "foundation-money-2-09",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "これは予算を少し超えています。",
+      "answers": [
+        {
+          "text": "This is a little over my budget."
+        }
+      ],
+      "note": "This is / That is のあとに、目の前や少し離れたものの名前を続けます。"
+    },
+    {
+      "id": "foundation-money-2-10",
+      "level": "初級",
+      "scene": "日常",
+      "category": "money",
+      "foundationStage": 2,
+      "topic": "支払いや予算についてたずねる",
+      "japanese": "値段をもう一度教えてください。",
+      "answers": [
+        {
+          "text": "Please tell me the price again."
+        }
+      ],
+      "note": "Please のあとに動詞の原形を置いて、相手に丁寧に頼みます。"
+    }
+  ]
+}

@@ -1,13 +1,60 @@
+import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:phrase_flow/domain.dart';
 import 'package:phrase_flow/main.dart';
+import 'package:phrase_flow/growth_widgets.dart';
 import 'package:phrase_flow/monetization.dart';
 import 'package:phrase_flow/practice_allowance.dart';
 import 'package:phrase_flow/quests.dart';
 import 'widget_test.dart' show MemoryStore, q, tapText;
 
 void main() {
+  testWidgets('skill tree review uses a ticket and returns to the same level', (
+    tester,
+  ) async {
+    final foundations = Question.decode(
+      File('assets/foundations.json').readAsStringSync(),
+    );
+    final travel = foundations
+        .where((question) => question.category == 'travel')
+        .toList();
+    final initial = LearningData()
+        .withInterests(['travel'])
+        .withReviewGoal(1)
+        .rate(travel.first.id, false, DateTime.now());
+    final store = MemoryStore()..raw = initial.encode();
+    await tester.pumpWidget(
+      PhraseFlowApp(
+        store: store,
+        monetization: Monetization(),
+        loadCatalog: () async => travel,
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tapText(tester, 'スキルツリーを見る');
+    await tester.tap(find.byTooltip('レベル2 ？？？'));
+    await tester.pumpAndSettle();
+    await tapText(tester, '復習 1問');
+    expect(find.byType(TrainingPage), findsOneWidget);
+    await tapText(tester, '答えを表示');
+    await tapText(tester, 'できた');
+    await tapText(tester, 'スキルツリーに戻る');
+    expect(find.byType(SkillTreePage), findsOneWidget);
+    expect(
+      tester.widget<ChoiceChip>(find.widgetWithText(ChoiceChip, '2')).selected,
+      isTrue,
+    );
+    expect(
+      tester
+          .widget<FilledButton>(find.widgetWithText(FilledButton, '復習 0問'))
+          .onPressed,
+      isNull,
+    );
+    expect((await store.load()).allowance.usedSets, 1);
+    await tester.pumpWidget(const SizedBox());
+  });
+
   for (final scenario in [
     (name: 'free first', used: 0, tickets: 2, unlimited: false, fail: false),
     (name: 'extra ticket', used: 3, tickets: 1, unlimited: false, fail: false),
@@ -37,7 +84,7 @@ void main() {
       );
       await tester.pumpAndSettle();
       store.fail = scenario.fail;
-      await tapText(tester, '復習（1問）');
+      await tapText(tester, '復習\n1問');
       final allowed =
           !scenario.fail &&
           (scenario.unlimited || scenario.used < 3 || scenario.tickets > 0);
@@ -86,7 +133,7 @@ void main() {
     );
     await tester.pumpAndSettle();
     for (final success in [false, true]) {
-      await tapText(tester, '復習（1問）');
+      await tapText(tester, '復習\n1問');
       expect(find.text('1 / 2 回 できた'), findsOneWidget);
       expect(find.textContaining('TOPのiアイコン'), findsOneWidget);
       await tapText(tester, '答えを表示');
@@ -96,7 +143,7 @@ void main() {
       expect(entry.needsReview, !success);
       await tapText(tester, 'ホームに戻る');
     }
-    expect(find.text('復習（0問）'), findsOneWidget);
+    expect(find.text('復習\n0問'), findsOneWidget);
     await tester.pumpWidget(const SizedBox());
   });
 

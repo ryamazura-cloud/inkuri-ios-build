@@ -38,9 +38,9 @@ void main() {
           ),
         ),
       );
-      expect(find.byTooltip('美容/コスメ レベル2 彩りの使い手'), findsOneWidget);
-      expect(find.byTooltip('旅行/観光 レベル5 七つの海の冒険家'), findsOneWidget);
-      expect(find.byTooltip('ビジネス/経済 レベル5 未来の開拓者 ・全レベル達成'), findsOneWidget);
+      expect(find.byTooltip('美容/コスメ レベル4 彩りの使い手'), findsOneWidget);
+      expect(find.byTooltip('旅行/観光 レベル7 七つの海の冒険家'), findsOneWidget);
+      expect(find.byTooltip('ビジネス/経済 レベル7 未来の開拓者 ・全レベル達成'), findsOneWidget);
       expect(find.text('ペット'), findsNothing);
       expect(find.byIcon(Icons.grid_view_rounded), findsOneWidget);
       await t.tap(find.text('カテゴリー変更'));
@@ -113,7 +113,7 @@ void main() {
       lessThan(t.getTopLeft(find.text('カテゴリーの成長')).dy),
     );
     await tapText(t, '旅行/観光');
-    expect(find.text('旅行/観光・レベル2 街角の探検家'), findsOneWidget);
+    expect(find.text('旅行/観光・レベル4 街角の探検家'), findsOneWidget);
     expect(
       LearningData.decode(store.raw!).challengePasses['travel|stage-1'],
       isNotNull,

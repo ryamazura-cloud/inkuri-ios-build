@@ -106,6 +106,7 @@ void main() {
       final catalog = AudioCatalog.decode(jsonEncode(raw));
       final questions = [
         ...Question.decode(File('assets/questions.json').readAsStringSync()),
+        ...Question.decode(File('assets/foundations.json').readAsStringSync()),
         ...Question.decode(File('assets/grammar.json').readAsStringSync()),
       ];
       final supplementTexts = questions
@@ -118,9 +119,9 @@ void main() {
         ...questions.expand((q) => q.answers.map((a) => a.text)),
         ...supplementTexts,
       };
-      expect(texts.length, 3865);
+      expect(texts.length, 4217);
       expect(catalog.clips.keys.toSet(), texts);
-      expect(catalog.clips.values.toSet().length, 3865);
+      expect(catalog.clips.values.toSet().length, 4217);
       expect(raw['audioFormat'], 'AAC-LC mono 24000 Hz M4A 48 kbps');
       expect(
         Directory(

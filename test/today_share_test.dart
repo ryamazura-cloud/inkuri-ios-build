@@ -184,7 +184,7 @@ void main() {
     );
     await tester.pumpAndSettle();
     await tap(tester, 'スキルツリーを見る');
-    await tap(tester, 'レベル1 家事勉強中の学習へ');
+    await tap(tester, 'レベル3 家事勉強中の学習へ');
     await tap(tester, '答えを表示');
     await tap(tester, 'できた');
     expect(find.text('今日の取り組みをシェア'), findsOneWidget);

@@ -156,9 +156,14 @@ class PhraseFlowApp extends StatelessWidget {
               : () async => const GrammarCatalog.empty()),
       loadCatalog:
           loadCatalog ??
-          () async => Question.decode(
-            await rootBundle.loadString('assets/questions.json'),
-          ),
+          () async => [
+            ...Question.decode(
+              await rootBundle.loadString('assets/questions.json'),
+            ),
+            ...Question.decode(
+              await rootBundle.loadString('assets/foundations.json'),
+            ),
+          ],
     ),
   );
 }
@@ -189,6 +194,8 @@ class StudyHome extends StatefulWidget {
   State<StudyHome> createState() => _StudyHomeState();
 }
 
+enum _HomeTab { training, quests, history }
+
 class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
   List<Question> catalog = [];
   GrammarCatalog grammar = const GrammarCatalog.empty();
@@ -198,7 +205,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
   List<Question> get allQuestions => [...catalog, ...grammar.questions];
   LearningData data = LearningData();
   bool loading = true, failed = false;
-  int page = 0;
+  _HomeTab page = _HomeTab.training;
   Future<void> _writes = Future.value();
   bool _startingPractice = false;
   bool _tutorialRunning = false;
@@ -505,7 +512,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
     final beforeXp = GrowthProgress(data).xp;
     setState(() {
       _tutorialRunning = true;
-      page = 0;
+      page = _HomeTab.training;
     });
     try {
       if (await _guideTrainingMode(
@@ -513,7 +520,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
             TrainingMode.adventure,
             title: '興味のあるテーマで、冒険しよう',
             description:
-                '冒険モードでは、旅行や料理など好きなカテゴリーを選べます。「スキルツリーを見る」から練習を始め、挑戦に合格すると次の段階へ進めます。',
+                '冒険モードでは、「スキルツリーを見る」から旅行や料理などを選べます。初めて学ぶカテゴリーは、短い英文から練習する「基礎」のレベル1から始まります。',
           ) &&
           await _guideTrainingMode(
             tour,
@@ -596,7 +603,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
           context,
           title: '復習は、ここから',
           description:
-              '「まだ難しい」を選んだ問題は、この「復習」から練習できます。初期設定では「できた」が累計5回になるまで復習対象に残ります。${weak.isEmpty ? '今は復習対象がないため、ボタンはお休み中です。' : '今は${weak.length}問が復習対象になっています。'}',
+              '「まだ難しい」を選んだ問題は、モード切替の横にある「復習」から練習できます。スキルツリー右上からも同じ復習を開けます。初期設定では「できた」が累計5回になると復習完了です。${weak.isEmpty ? '今は復習対象がないため、ボタンはお休み中です。' : '今は${weak.length}問が復習対象になっています。'}',
           spots: [TutorialSpot(_tutorialReview, 'review', '復習')],
           nextLabel: '確認しました',
         );
@@ -605,12 +612,13 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
         if (await tour.point(
                   context,
                   title: '続けた記録を見てみましょう',
-                  description: '下の「学習記録」をタップすると、取り組んだ問題数や学習時間を振り返れます。',
+                  description:
+                      '下の右端「学習記録」で、問題数や学習時間を振り返れます。中央の「クエスト」では、達成した報酬を受け取れます。',
                   spots: [TutorialSpot(_tutorialHistory, 'history', '学習記録')],
                 ) !=
                 null &&
             mounted) {
-          setState(() => page = 1);
+          setState(() => page = _HomeTab.history);
           await tour.point(
             context,
             title: '学習の積み重ねが見える画面',
@@ -625,7 +633,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
       if (mounted) {
         setState(() {
           _tutorialRunning = false;
-          page = 0;
+          page = _HomeTab.training;
         });
         if (!tour.canceled && widget.monetization != null) {
           await InteractiveTutorial().point(
@@ -699,16 +707,6 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
     return receipt;
   }
 
-  Future<void> _openQuests() => Navigator.of(context).push<void>(
-    MaterialPageRoute(
-      builder: (_) => QuestPage(
-        data: () => data,
-        onClaim: _claimQuest,
-        ticketsEnabled: _limited,
-      ),
-    ),
-  );
-
   Future<void> _changeMode(TrainingMode selected) async {
     if (modeSaving || selected == mode) return;
     FocusManager.instance.primaryFocus?.unfocus();
@@ -751,6 +749,9 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
           data: data,
           initialCategory: initialCategory ?? _lastSkillCategory,
           onCategoryChanged: (id) => _lastSkillCategory = id,
+          currentData: () => data,
+          reviewCount: () => _reviewQuestions.length,
+          onReview: () => _startReview(returnToSkillTree: true),
         ),
       ),
     );
@@ -786,10 +787,20 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
       ) ??
       false;
 
+  List<Question> get _reviewQuestions =>
+      selectQuestions(allQuestions, data, reviewOnly: true);
+
+  Future<void> _startReview({bool returnToSkillTree = false}) => _start(
+    only: _reviewQuestions,
+    review: true,
+    returnToSkillTree: returnToSkillTree,
+  );
+
   Future<void> _start({
     required List<Question> only,
     SkillChoice? challenge,
     bool review = false,
+    bool returnToSkillTree = false,
   }) async {
     if (only.isEmpty || _startingPractice) return;
     _startingPractice = true;
@@ -819,7 +830,12 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
           return;
         }
       }
-      await _runPractice(only: only, challenge: challenge, review: review);
+      await _runPractice(
+        only: only,
+        challenge: challenge,
+        review: review,
+        returnToSkillTree: returnToSkillTree,
+      );
     } finally {
       _startingPractice = false;
     }
@@ -829,6 +845,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
     required List<Question> only,
     required SkillChoice? challenge,
     required bool review,
+    required bool returnToSkillTree,
   }) async {
     final candidates = only;
     final labels = stageLabels(catalog, progress: data);
@@ -838,6 +855,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
       MaterialPageRoute<bool>(
         builder: (_) => TrainingPage(
           returnCompletion: true,
+          returnToSkillTree: returnToSkillTree,
           studyData: () => data,
           reviewGoal: review ? data.reviewGoal : null,
           reviewProgress: review
@@ -886,7 +904,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
       ),
     );
     if (!mounted) return;
-    setState(() => page = 0);
+    setState(() => page = _HomeTab.training);
     if (completed == true && challenge == null) _scheduleStoreReview();
   }
 
@@ -1004,38 +1022,50 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
         widget.monetization != null &&
         (MediaQuery.sizeOf(context).width < 370 ||
             MediaQuery.textScalerOf(context).scale(14) > 20);
+    final isTraining = page == _HomeTab.training;
+    final reviewQuestions = isTraining ? _reviewQuestions : const <Question>[];
+    final claimable =
+        learningQuests(data, DateTime.now(), ticketsEnabled: _limited)
+            .where(
+              (quest) =>
+                  quest.claimable &&
+                  !quest.ticketBalanceFull(data, ticketsEnabled: _limited),
+            )
+            .length;
     return Scaffold(
       appBar: AppBar(
-        title: Semantics(
-          label: 'インクリ',
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              ClipRRect(
-                borderRadius: BorderRadius.circular(10),
-                child: Image.asset(
-                  'assets/brand/inkuri-icon.png',
-                  width: 40,
-                  height: 40,
-                  excludeFromSemantics: true,
-                ),
-              ),
-              const SizedBox(width: 8),
-              const Flexible(
-                child: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Text(
-                    'インクリ',
-                    style: TextStyle(
-                      fontWeight: FontWeight.w800,
-                      letterSpacing: 1,
+        title: page == _HomeTab.quests
+            ? const Text('クエスト')
+            : Semantics(
+                label: 'インクリ',
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(10),
+                      child: Image.asset(
+                        'assets/brand/inkuri-icon.png',
+                        width: 40,
+                        height: 40,
+                        excludeFromSemantics: true,
+                      ),
                     ),
-                  ),
+                    const SizedBox(width: 8),
+                    const Flexible(
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          'インクリ',
+                          style: TextStyle(
+                            fontWeight: FontWeight.w800,
+                            letterSpacing: 1,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
                 ),
               ),
-            ],
-          ),
-        ),
         actions: [
           IconButton(
             tooltip: '学習リマインダー',
@@ -1071,81 +1101,58 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
           alignment: Alignment.topCenter,
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 680),
-            child: Column(
-              children: [
-                if (page == 0)
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(24, 12, 24, 0),
-                    child: TrainingModeSwitch(
-                      key: _tutorialMode,
-                      adventureKey: _tutorialAdventureMode,
-                      grammarKey: _tutorialGrammarMode,
-                      mode: mode,
-                      onChanged: modeSaving ? null : _changeMode,
-                    ),
+            child: page == _HomeTab.quests
+                ? QuestList(
+                    data: () => data,
+                    onClaim: _claimQuest,
+                    ticketsEnabled: _limited,
+                  )
+                : Column(
+                    children: [
+                      if (isTraining)
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(24, 12, 24, 0),
+                          child: TrainingModeSwitch(
+                            compactModeKey: _tutorialMode,
+                            adventureKey: _tutorialAdventureMode,
+                            grammarKey: _tutorialGrammarMode,
+                            reviewKey: _tutorialReview,
+                            mode: mode,
+                            onChanged: modeSaving ? null : _changeMode,
+                            reviewCount: reviewQuestions.length,
+                            onReview: reviewQuestions.isEmpty
+                                ? null
+                                : _startReview,
+                          ),
+                        ),
+                      Expanded(
+                        child: ListView(
+                          controller: isTraining ? _homeScroll : null,
+                          padding: const EdgeInsets.fromLTRB(24, 20, 24, 32),
+                          children: isTraining ? _home() : _history(),
+                        ),
+                      ),
+                    ],
                   ),
-                if (page == 0)
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(24, 8, 24, 8),
-                    child: HomeLearningActions(
-                      reviewKey: _tutorialReview,
-                      weakCount: selectQuestions(
-                        allQuestions,
-                        data,
-                        reviewOnly: true,
-                      ).length,
-                      claimable:
-                          learningQuests(
-                                data,
-                                DateTime.now(),
-                                ticketsEnabled: _limited,
-                              )
-                              .where(
-                                (q) =>
-                                    q.claimable &&
-                                    !q.ticketBalanceFull(
-                                      data,
-                                      ticketsEnabled: _limited,
-                                    ),
-                              )
-                              .length,
-                      onReview:
-                          selectQuestions(
-                            allQuestions,
-                            data,
-                            reviewOnly: true,
-                          ).isEmpty
-                          ? null
-                          : () => _start(
-                              review: true,
-                              only: selectQuestions(
-                                allQuestions,
-                                data,
-                                reviewOnly: true,
-                              ),
-                            ),
-                      onQuests: _openQuests,
-                    ),
-                  ),
-                Expanded(
-                  child: ListView(
-                    controller: page == 0 ? _homeScroll : null,
-                    padding: const EdgeInsets.fromLTRB(24, 20, 24, 32),
-                    children: page == 0 ? _home() : _history(),
-                  ),
-                ),
-              ],
-            ),
           ),
         ),
       ),
       bottomNavigationBar: NavigationBar(
-        selectedIndex: page,
-        onDestinationSelected: (value) => setState(() => page = value),
+        selectedIndex: page.index,
+        onDestinationSelected: (value) =>
+            setState(() => page = _HomeTab.values[value]),
         destinations: [
           const NavigationDestination(
             icon: Icon(Icons.auto_stories_outlined),
             label: 'トレーニング',
+          ),
+          NavigationDestination(
+            icon: Badge(
+              isLabelVisible: claimable > 0,
+              label: Text('$claimable'),
+              child: const Icon(Icons.emoji_events_outlined),
+            ),
+            label: 'クエスト',
           ),
           NavigationDestination(
             key: _tutorialHistory,
@@ -1162,11 +1169,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
       if (TrainingModeSwitch.compact(context))
         const Padding(
           padding: EdgeInsets.only(bottom: 12),
-          child: Text(
-            '冒険：好きなテーマで英作文。修行：文法を単元ごとに練習。'
-            '\n'
-            'どちらのモードで学んでも、EXPは共通レベルに加算されます。',
-          ),
+          child: Text('冒険：好きなテーマで英作文。修行：文法を単元ごとに練習。'),
         ),
       if (_showUpdateNotice && !_tutorialRunning) ...[
         Card(
@@ -1557,6 +1560,7 @@ class TrainingPage extends StatefulWidget {
     required this.onRate,
     this.speechEngine,
     this.returnCompletion = false,
+    this.returnToSkillTree = false,
     this.onTime,
     this.now,
     this.growth,
@@ -1572,6 +1576,7 @@ class TrainingPage extends StatefulWidget {
   });
   final SpeechEngine? speechEngine;
   final bool returnCompletion;
+  final bool returnToSkillTree;
   final List<Question> questions;
   final Future<void> Function(Question, bool) onRate;
   final Future<void> Function(Map<String, int>)? onTime;
@@ -1666,7 +1671,7 @@ class _TrainingPageState extends State<TrainingPage>
       context,
       title: '日本語を見て、英文を考えましょう',
       description:
-          '目標は2秒以内に英文を考え始めること。声に出しても、頭の中で考えても大丈夫です。考えたら「答えを表示」をタップしてください。',
+          '日本語を見て、2秒以内に英文を考え始めましょう。英文が浮かんだら声に出してみてください。それから「答えを表示」をタップします。',
       spots: [TutorialSpot(_tutorialReveal, 'reveal', '答えを表示')],
       alignment: .8,
     );
@@ -1950,6 +1955,10 @@ class _TrainingPageState extends State<TrainingPage>
     final shareNow = _now;
     final todayQuestions = shareData?.days[dayKey(shareNow)]?.questions ?? 0;
     final showDailyShare = shareData != null && todayQuestions >= 30;
+    final returnLabel =
+        widget.challengeLabel != null || widget.returnToSkillTree
+        ? 'スキルツリーに戻る'
+        : 'ホームに戻る';
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -2041,13 +2050,10 @@ class _TrainingPageState extends State<TrainingPage>
               side: const BorderSide(color: teal),
             ),
             onPressed: _exit,
-            child: Text(widget.challengeLabel == null ? 'ホームに戻る' : 'スキルツリーに戻る'),
+            child: Text(returnLabel),
           ),
         ] else
-          FilledButton(
-            onPressed: _exit,
-            child: Text(widget.challengeLabel == null ? 'ホームに戻る' : 'スキルツリーに戻る'),
-          ),
+          FilledButton(onPressed: _exit, child: Text(returnLabel)),
         if (widget.questions.length == 10 && widget.challengeLabel == null) ...[
           ?widget.completionBanner,
         ],
@@ -2110,10 +2116,8 @@ class _TrainingPageState extends State<TrainingPage>
               : '${widget.levelLabelForQuestion?.call(q) ?? q.level}  /  ${q.scene}${q.topic.isEmpty ? '' : '  /  ${q.topic}'}',
           style: const TextStyle(color: teal, fontWeight: FontWeight.w600),
         ),
-        const SizedBox(height: 16),
-        const Text('次の日本語を、英語にしてみましょう。', style: TextStyle(fontSize: 13)),
         if (widget.reviewGoal case final goal?) ...[
-          const SizedBox(height: 16),
+          const SizedBox(height: 20),
           Text(
             '${widget.reviewProgress?.call(q)?.reviewSuccesses ?? 0} / $goal 回 できた',
             style: const TextStyle(color: teal, fontWeight: FontWeight.w700),
@@ -2125,6 +2129,13 @@ class _TrainingPageState extends State<TrainingPage>
           ),
         ],
         const SizedBox(height: 20),
+        if (!revealed) ...[
+          const _SpeakingGuide(
+            title: '英文が浮かんだら、声に出そう',
+            detail: '目安は、日本語を見て2秒以内に考え始めること。',
+          ),
+          const SizedBox(height: 20),
+        ],
         _surface([
           const Text(
             'JAPANESE',
@@ -2137,8 +2148,6 @@ class _TrainingPageState extends State<TrainingPage>
               context,
             ).textTheme.headlineSmall?.copyWith(height: 1.6),
           ),
-          const SizedBox(height: 24),
-          const Text('声に出しても、頭の中でも。', style: TextStyle(fontSize: 12)),
         ]),
         const SizedBox(height: 24),
         if (!revealed) ...[
@@ -2191,6 +2200,11 @@ class _TrainingPageState extends State<TrainingPage>
                 text: q.answers.first.text,
                 enabled: !saving,
               ),
+              const SizedBox(height: 12),
+              const _SpeakingGuide(
+                title: '言えなかったら、3〜5回声に出そう',
+                detail: '音声を聞いて、英文をまねして言ってみましょう。',
+              ),
               AnswerAlternatives(question: q, speech: speech, enabled: !saving),
             ]),
           ),
@@ -2229,6 +2243,50 @@ class _TrainingPageState extends State<TrainingPage>
       ],
     );
   }
+}
+
+class _SpeakingGuide extends StatelessWidget {
+  const _SpeakingGuide({required this.title, required this.detail});
+
+  final String title;
+  final String detail;
+
+  @override
+  Widget build(BuildContext context) => Container(
+    padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+    decoration: BoxDecoration(
+      color: const Color(0xFFE6F1EB),
+      borderRadius: BorderRadius.circular(16),
+      border: Border.all(color: const Color(0xFFC4DCD2)),
+    ),
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Icon(Icons.record_voice_over_outlined, size: 20, color: teal),
+        const SizedBox(width: 10),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                title,
+                style: const TextStyle(
+                  color: teal,
+                  fontWeight: FontWeight.w700,
+                  fontSize: 13,
+                ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                detail,
+                style: const TextStyle(color: ink, fontSize: 12, height: 1.45),
+              ),
+            ],
+          ),
+        ),
+      ],
+    ),
+  );
 }
 
 Widget _surface(List<Widget> children) => Container(

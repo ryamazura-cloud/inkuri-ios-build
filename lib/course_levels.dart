@@ -7,14 +7,41 @@ class CourseLevel {
   String get label => 'レベル$number $name';
 }
 
-// Keys and order are persistent progression IDs; titles are presentation only.
-const courseLevels = [
-  CourseLevel('stage-1', '見習い', 1),
-  CourseLevel('stage-2', '探究者', 2),
-  CourseLevel('stage-3', '使い手', 3),
-  CourseLevel('stage-4', '導き手', 4),
-  CourseLevel('stage-5', '達人', 5),
+const foundationCourseLevels = [
+  CourseLevel('foundation-1', '基礎の一歩', 1),
+  CourseLevel('foundation-2', '基礎の見習い', 2),
 ];
+
+// Preserve the saved challenge keys and question groups for the original levels.
+const adventureCourseLevels = [
+  CourseLevel('stage-1', '見習い', 3),
+  CourseLevel('stage-2', '探究者', 4),
+  CourseLevel('stage-3', '使い手', 5),
+  CourseLevel('stage-4', '導き手', 6),
+  CourseLevel('stage-5', '達人', 7),
+];
+
+const courseLevels = [...foundationCourseLevels, ...adventureCourseLevels];
+
+const foundationTitles = <String, List<String>>{
+  'beauty': ['鏡の前の一歩', 'コスメの見習い'],
+  'health': ['元気への一歩', '健康の見習い'],
+  'food': ['台所の一歩', '小さな料理人'],
+  'fashion': ['服選びの一歩', '色合わせの見習い'],
+  'entertainment': ['観客の一歩', '上映前の案内人'],
+  'lifestyle': ['暮らしの一歩', '暮らしの工夫見習い'],
+  'parenting': ['お世話の一歩', '見守りの見習い'],
+  'learning': ['学びの一歩', '学びの見習い'],
+  'relationships': ['会話の一歩', 'お誘いの見習い'],
+  'pets': ['お世話のはじめ', 'ペットのお世話見習い'],
+  'games': ['遊びの一歩', 'ゲームの見習い'],
+  'business': ['仕事の一歩', '仕事の見習い'],
+  'travel': ['はじめの一歩', '道の案内人'],
+  'cars': ['ドライブの一歩', '道をえらぶ見習い'],
+  'gadgets': ['機器を使う一歩', '機器の使い方見習い'],
+  'sports': ['運動の一歩', '練習の見習い'],
+  'money': ['お金を学ぶ一歩', 'お買い物の見習い'],
+};
 
 const categoryTitles = <String, List<String>>{
   'beauty': ['美容初心者', '彩りの使い手', '美肌の案内人', '輝きの仕立て屋', '美の錬金術師'],
@@ -37,10 +64,19 @@ const categoryTitles = <String, List<String>>{
 };
 CourseLevel courseLevel(String key, {String? category}) {
   final stage = courseLevels.singleWhere((s) => s.key == key);
-  final titles = categoryTitles[category];
+  final foundationIndex = foundationCourseLevels.indexOf(stage);
+  final titles = foundationIndex >= 0
+      ? foundationTitles[category]
+      : categoryTitles[category];
   return titles == null
       ? stage
-      : CourseLevel(stage.key, titles[stage.number - 1], stage.number);
+      : CourseLevel(
+          stage.key,
+          titles[foundationIndex >= 0
+              ? foundationIndex
+              : adventureCourseLevels.indexOf(stage)],
+          stage.number,
+        );
 }
 
 bool isCourseLevel(String key) => courseLevels.any((s) => s.key == key);

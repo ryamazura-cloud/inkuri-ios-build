@@ -213,7 +213,7 @@ void main() {
     expect(find.textContaining('苦手問題'), findsNothing);
     expect(find.text('復習設定'), findsNothing);
     await tapText(tester, 'トレーニング');
-    await tapText(tester, '復習（1問）');
+    await tapText(tester, '復習\n1問');
     await tapText(tester, '答えを表示');
     await tapText(tester, 'できた');
     await tapText(tester, 'ホームに戻る');
@@ -232,7 +232,7 @@ void main() {
     await tapText(tester, '保存する');
     expect(find.text('「できた」1回で復習完了'), findsOneWidget);
     await tapText(tester, '閉じる');
-    expect(find.text('復習（0問）'), findsOneWidget);
+    expect(find.text('復習\n0問'), findsOneWidget);
     final saved = await store.load();
     expect(saved.reviewGoal, 1);
     final entry = saved.entries[q.id]!;

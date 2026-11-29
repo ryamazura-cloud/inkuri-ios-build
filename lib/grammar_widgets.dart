@@ -8,25 +8,71 @@ class TrainingModeSwitch extends StatelessWidget {
     super.key,
     required this.mode,
     required this.onChanged,
+    required this.reviewCount,
+    required this.onReview,
     this.adventureKey,
     this.grammarKey,
+    this.reviewKey,
+    this.compactModeKey,
   });
   final TrainingMode mode;
   final ValueChanged<TrainingMode>? onChanged;
-  final GlobalKey? adventureKey, grammarKey;
+  final VoidCallback? onReview;
+  final int reviewCount;
+  final GlobalKey? adventureKey, grammarKey, reviewKey, compactModeKey;
   static bool compact(BuildContext context) =>
-      MediaQuery.sizeOf(context).width < 360 ||
+      MediaQuery.sizeOf(context).width < 382 ||
       MediaQuery.sizeOf(context).height < 550 ||
       MediaQuery.textScalerOf(context).scale(14) > 18;
 
-  static const adventureDescription = '好きなテーマで英作文';
-  static const grammarDescription = '文法を単元ごとに練習';
-  static const commonXpDescription = 'どちらのモードで学んでも、EXPは共通レベルに加算されます。';
-
   @override
   Widget build(BuildContext context) {
+    final review = FilledButton(
+      key: reviewKey,
+      onPressed: onReview,
+      style: FilledButton.styleFrom(
+        foregroundColor: const Color(0xFF6B450F),
+        backgroundColor: const Color(0xFFFFE5B8),
+        disabledForegroundColor: const Color(0xFF756650),
+        disabledBackgroundColor: const Color(0xFFF2EBDD),
+        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 8),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+        side: BorderSide(
+          color: onReview == null
+              ? const Color(0xFFD7CDBD)
+              : const Color(0xFFDBAA58),
+        ),
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Icon(Icons.replay, size: 17),
+          Text(
+            '復習\n$reviewCount問',
+            semanticsLabel: '復習（$reviewCount問）',
+            textAlign: TextAlign.center,
+            style: const TextStyle(fontWeight: FontWeight.w700),
+          ),
+        ],
+      ),
+    );
     if (compact(context)) {
-      return _CompactTrainingModeSwitch(mode: mode, onChanged: onChanged);
+      return Row(
+        children: [
+          Expanded(
+            flex: 5,
+            child: KeyedSubtree(
+              key: compactModeKey,
+              child: _CompactTrainingModeSwitch(
+                mode: mode,
+                onChanged: onChanged,
+              ),
+            ),
+          ),
+          const SizedBox(width: 8),
+          Flexible(flex: 2, child: review),
+        ],
+      );
     }
     Widget option(TrainingMode value, String title, String subtitle) {
       final selected = mode == value;
@@ -34,7 +80,7 @@ class TrainingModeSwitch extends StatelessWidget {
       final style = OutlinedButton.styleFrom(
         foregroundColor: color,
         backgroundColor: selected ? const Color(0xFF176B61) : Colors.white,
-        padding: const EdgeInsets.all(12),
+        padding: const EdgeInsets.all(8),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       );
       return Semantics(
@@ -63,49 +109,36 @@ class TrainingModeSwitch extends StatelessWidget {
       );
     }
 
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final adventure = option(
-          TrainingMode.adventure,
-          '冒険モード',
-          adventureDescription,
-        );
-        final grammar = option(
-          TrainingMode.grammar,
-          '修行モード',
-          grammarDescription,
-        );
-        final stack =
-            constraints.maxWidth < 310 ||
-            MediaQuery.textScalerOf(context).scale(14) > 19;
-        return Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Text(
-              '現在のモード：${mode == TrainingMode.adventure ? '冒険' : '修行'}モード',
-              style: const TextStyle(
-                fontWeight: FontWeight.w700,
-                color: Color(0xFF176B61),
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(
+          '現在のモード：${mode == TrainingMode.adventure ? '冒険' : '修行'}モード',
+          style: const TextStyle(
+            fontWeight: FontWeight.w700,
+            color: Color(0xFF176B61),
+          ),
+        ),
+        const SizedBox(height: 8),
+        IntrinsicHeight(
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(
+                flex: 5,
+                child: option(TrainingMode.adventure, '冒険モード', 'テーマで英作文'),
               ),
-            ),
-            const SizedBox(height: 8),
-            if (stack) ...[
-              adventure,
-              const SizedBox(height: 8),
-              grammar,
-            ] else
-              Row(
-                children: [
-                  Expanded(child: adventure),
-                  const SizedBox(width: 8),
-                  Expanded(child: grammar),
-                ],
+              const SizedBox(width: 6),
+              Expanded(
+                flex: 5,
+                child: option(TrainingMode.grammar, '修行モード', '文法ごとに練習'),
               ),
-            const SizedBox(height: 8),
-            const Text(commonXpDescription),
-          ],
-        );
-      },
+              const SizedBox(width: 6),
+              Expanded(flex: 3, child: review),
+            ],
+          ),
+        ),
+      ],
     );
   }
 }

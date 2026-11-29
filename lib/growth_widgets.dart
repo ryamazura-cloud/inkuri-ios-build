@@ -4,6 +4,7 @@ import 'growth.dart';
 import 'interests.dart';
 import 'interest_picker.dart';
 import 'course_levels.dart';
+import 'stages.dart';
 
 const _teal = Color(0xFF176B61);
 
@@ -53,7 +54,7 @@ class GrowthCard extends StatelessWidget {
                     title: const Text('学びが、経験値になる。'),
                     content: const SingleChildScrollView(
                       child: Text(
-                        'どのカテゴリーでも、学習のEXPは共通レベルへ合算されます。共通レベルが上がると役職も昇格します。興味分野を変えても、過去に学んだ分のEXPは残ります。\n\n「できた」で10 EXP、「まだ難しい」でも5 EXP。復習や繰り返しにも経験値が入り、レベルアップします。修行モードでの文法練習も、同じ共通EXPに加算されます。クエストを達成し、報酬を受け取ると追加のEXPが入ります。\n\nスキルは、同じ問題の繰り返しではなく、異なる問題を一度以上「できた」にすると育ちます。各分野には5段階のオリジナル称号があり、挑戦の合格で次の称号へ成長します。各レベルを8割クリア（端数切り上げ）すると、そのレベルの挑戦問題が開きます。挑戦は毎回ランダムに5問、その回で4問以上「できた」にすると合格し、次の難易度が開きます。レベル5の合格はその分野の最終達成です。判定は自己評価です。\n\n起動や学習時間だけではEXPは増えません。レベルとスキルはアプリ内の学習実績を表す目安です。',
+                        'どのカテゴリーでも、学習のEXPは共通レベルへ合算されます。共通レベルが上がると役職も昇格します。興味分野を変えても、過去に学んだ分のEXPは残ります。\n\n「できた」で10 EXP、「まだ難しい」でも5 EXP。復習や繰り返しにも経験値が入り、レベルアップします。修行モードでの文法練習も、同じ共通EXPに加算されます。クエストを達成し、報酬を受け取ると追加のEXPが入ります。\n\nスキルは、同じ問題の繰り返しではなく、異なる問題を一度以上「できた」にすると育ちます。各分野には7段階のオリジナル称号があり、挑戦の合格で次の称号へ成長します。各レベルを8割クリア（端数切り上げ）すると、そのレベルの挑戦問題が開きます。挑戦は毎回ランダムに5問、その回で4問以上「できた」にすると合格し、次の難易度が開きます。レベル7の合格はその分野の最終達成です。判定は自己評価です。\n\n起動や学習時間だけではEXPは増えません。レベルとスキルはアプリ内の学習実績を表す目安です。',
                       ),
                     ),
                     actions: [
@@ -253,11 +254,17 @@ class SkillTreePage extends StatefulWidget {
     required this.data,
     this.initialCategory,
     this.onCategoryChanged,
+    this.currentData,
+    this.reviewCount,
+    this.onReview,
   });
   final List<Question> catalog;
   final LearningData data;
   final String? initialCategory;
   final ValueChanged<String>? onCategoryChanged;
+  final LearningData Function()? currentData;
+  final int Function()? reviewCount;
+  final Future<void> Function()? onReview;
   @override
   State<SkillTreePage> createState() => _SkillTreePageState();
 }
@@ -265,31 +272,52 @@ class SkillTreePage extends StatefulWidget {
 class _SkillTreePageState extends State<SkillTreePage> {
   late String category;
   int selectedStage = 0;
+  bool reviewing = false;
+  LearningData get data => widget.currentData?.call() ?? widget.data;
   @override
   void initState() {
     super.initState();
-    category = widget.data.interests.contains(widget.initialCategory)
+    category = data.interests.contains(widget.initialCategory)
         ? widget.initialCategory!
-        : widget.data.interests.firstOrNull ?? '';
+        : data.interests.firstOrNull ?? '';
     selectedStage = currentStage(category);
   }
 
   int currentStage(String id) {
     final skills = interestSkills(
       widget.catalog,
-      widget.data,
+      data,
     ).where((s) => s.categoryId == id).toList();
-    final next = skills.indexWhere((s) => s.unlocked && !s.challengePassed);
+    final hasOpenedApplication = skills.any(
+      (s) =>
+          s.unlocked &&
+          courseLevel(s.level).number >= adventureCourseLevels.first.number,
+    );
+    final next = skills.indexWhere(
+      (s) =>
+          s.unlocked &&
+          !s.challengePassed &&
+          (!hasOpenedApplication ||
+              courseLevel(s.level).number >=
+                  adventureCourseLevels.first.number),
+    );
     return next < 0 ? (skills.isEmpty ? 0 : skills.length - 1) : next;
+  }
+
+  Future<void> _review() async {
+    setState(() => reviewing = true);
+    try {
+      await widget.onReview?.call();
+    } finally {
+      if (mounted) setState(() => reviewing = false);
+    }
   }
 
   Future<void> switchCategory() async {
     final choice = await showDialog<String>(
       context: context,
-      builder: (_) => _CategorySearch(
-        categories: widget.data.interests,
-        selected: category,
-      ),
+      builder: (_) =>
+          _CategorySearch(categories: data.interests, selected: category),
     );
     if (choice == null || !mounted || choice == category) return;
     setState(() {
@@ -303,11 +331,42 @@ class _SkillTreePageState extends State<SkillTreePage> {
   Widget build(BuildContext context) {
     final skills = interestSkills(
       widget.catalog,
-      widget.data,
+      data,
     ).where((s) => s.categoryId == category).toList();
+    final reviewCount = widget.reviewCount?.call() ?? 0;
+    final example =
+        skills.isEmpty || courseLevel(skills[selectedStage].level).number > 2
+        ? null
+        : selectStageQuestions(
+            widget.catalog,
+            category,
+            skills[selectedStage].level,
+          ).firstOrNull;
     return Scaffold(
       resizeToAvoidBottomInset: false,
-      appBar: AppBar(title: const Text('スキルツリー')),
+      appBar: AppBar(
+        title: const Text('スキルツリー', overflow: TextOverflow.ellipsis),
+        actions: [
+          if (widget.onReview != null)
+            Padding(
+              padding: const EdgeInsets.only(right: 12),
+              child: FilledButton.icon(
+                onPressed: reviewCount == 0 || reviewing ? null : _review,
+                style: FilledButton.styleFrom(
+                  backgroundColor: const Color(0xFFFFE5B8),
+                  foregroundColor: const Color(0xFF6B450F),
+                  disabledBackgroundColor: const Color(0xFFF2EBDD),
+                  disabledForegroundColor: const Color(0xFF756650),
+                  minimumSize: const Size(0, 40),
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  visualDensity: VisualDensity.compact,
+                ),
+                icon: const Icon(Icons.replay, size: 17),
+                label: Text('復習 $reviewCount問'),
+              ),
+            ),
+        ],
+      ),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
@@ -364,35 +423,110 @@ class _SkillTreePageState extends State<SkillTreePage> {
                                   const SizedBox(width: 12),
                                   Expanded(
                                     flex: 6,
-                                    child: Wrap(
-                                      spacing: 6,
-                                      runSpacing: 6,
-                                      children: [
-                                        for (var i = 0; i < skills.length; i++)
-                                          ChoiceChip(
-                                            label: Text(
-                                              MediaQuery.textScalerOf(
-                                                        context,
-                                                      ).scale(14) >
-                                                      18
-                                                  ? 'Lv. ${i + 1}'
-                                                  : '${i + 1} ${skills[i].unlocked ? courseLevel(skills[i].level, category: category).name : hiddenTitle}',
+                                    child: LayoutBuilder(
+                                      builder: (context, constraints) {
+                                        final columns =
+                                            constraints.maxWidth < 145 ||
+                                                MediaQuery.textScalerOf(
+                                                      context,
+                                                    ).scale(14) >
+                                                    18
+                                            ? 2
+                                            : 3;
+                                        final width =
+                                            (constraints.maxWidth -
+                                                (columns - 1) * 6) /
+                                            columns;
+                                        Widget group(
+                                          String title,
+                                          List<int> indexes,
+                                        ) => Column(
+                                          crossAxisAlignment:
+                                              CrossAxisAlignment.start,
+                                          children: [
+                                            Text(
+                                              title,
+                                              style: const TextStyle(
+                                                fontSize: 12,
+                                                color: _teal,
+                                                fontWeight: FontWeight.w700,
+                                              ),
                                             ),
-                                            avatar: Icon(
-                                              skills[i].challengePassed
-                                                  ? Icons.check_circle_outline
-                                                  : skills[i].unlocked
-                                                  ? Icons.circle_outlined
-                                                  : Icons.lock_outline,
-                                              size: 16,
+                                            const SizedBox(height: 4),
+                                            Wrap(
+                                              spacing: 6,
+                                              runSpacing: 3,
+                                              children: [
+                                                for (final i in indexes)
+                                                  SizedBox(
+                                                    width: width,
+                                                    child: ChoiceChip(
+                                                      label: Text(
+                                                        '${courseLevel(skills[i].level).number}',
+                                                      ),
+                                                      labelPadding:
+                                                          EdgeInsets.zero,
+                                                      padding:
+                                                          const EdgeInsets.symmetric(
+                                                            horizontal: 4,
+                                                          ),
+                                                      avatar: Icon(
+                                                        skills[i]
+                                                                .challengePassed
+                                                            ? Icons
+                                                                  .check_circle_outline
+                                                            : skills[i].unlocked
+                                                            ? Icons
+                                                                  .circle_outlined
+                                                            : Icons
+                                                                  .lock_outline,
+                                                        size: 15,
+                                                      ),
+                                                      showCheckmark: false,
+                                                      selected:
+                                                          selectedStage == i,
+                                                      onSelected: (_) =>
+                                                          setState(
+                                                            () =>
+                                                                selectedStage =
+                                                                    i,
+                                                          ),
+                                                      tooltip: skills[i]
+                                                          .displayLabel,
+                                                    ),
+                                                  ),
+                                              ],
                                             ),
-                                            selected: selectedStage == i,
-                                            onSelected: (_) => setState(
-                                              () => selectedStage = i,
-                                            ),
-                                            tooltip: skills[i].displayLabel,
-                                          ),
-                                      ],
+                                          ],
+                                        );
+                                        final basics = <int>[],
+                                            applied = <int>[];
+                                        for (
+                                          var i = 0;
+                                          i < skills.length;
+                                          i++
+                                        ) {
+                                          final target =
+                                              courseLevel(
+                                                    skills[i].level,
+                                                  ).number <=
+                                                  2
+                                              ? basics
+                                              : applied;
+                                          target.add(i);
+                                        }
+                                        return Column(
+                                          crossAxisAlignment:
+                                              CrossAxisAlignment.start,
+                                          children: [
+                                            if (basics.isNotEmpty) ...[
+                                              group('基礎', basics),
+                                              const SizedBox(height: 10),
+                                            ],
+                                            group('応用', applied),
+                                          ],
+                                        );
+                                      },
                                     ),
                                   ),
                                 ],
@@ -400,13 +534,14 @@ class _SkillTreePageState extends State<SkillTreePage> {
                               const SizedBox(height: 12),
                               _SkillNode(
                                 skill: skills[selectedStage],
+                                example: example,
                                 previousLabel: selectedStage > 0
                                     ? skills[selectedStage - 1].displayLabel
                                     : null,
                               ),
                               const SizedBox(height: 14),
                               const Text(
-                                '各レベルの通常問題を8割クリア → 挑戦で8割「できた」 → 次のレベルへ。レベル5の挑戦がゴールです。',
+                                '各レベルの通常問題を8割クリア → 挑戦で8割「できた」 → 次のレベルへ。レベル7の挑戦がゴールです。',
                                 style: TextStyle(fontSize: 12, height: 1.7),
                               ),
                             ],
@@ -535,9 +670,10 @@ class _CategorySearchState extends State<_CategorySearch> {
 }
 
 class _SkillNode extends StatelessWidget {
-  const _SkillNode({required this.skill, this.previousLabel});
+  const _SkillNode({required this.skill, this.previousLabel, this.example});
   final String? previousLabel;
   final LearningSkill skill;
+  final Question? example;
   @override
   Widget build(BuildContext context) {
     final color = skill.unlocked ? _teal : Colors.grey.shade600;
@@ -611,6 +747,35 @@ class _SkillNode extends StatelessWidget {
                   ? '$sceneLabel：$previousの挑戦問題に合格すると解放'
                   : '全問クリア！',
               style: TextStyle(fontSize: 12, color: color, height: 1.6),
+            ),
+          ],
+          if (example case final question?) ...[
+            const SizedBox(height: 14),
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: const Color(0xFFE6F1EB),
+                borderRadius: BorderRadius.circular(14),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    question.topic,
+                    style: const TextStyle(
+                      fontSize: 13,
+                      color: _teal,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(question.japanese),
+                  Text(
+                    question.answers.first.text,
+                    style: const TextStyle(fontWeight: FontWeight.w700),
+                  ),
+                ],
+              ),
             ),
           ],
           const SizedBox(height: 14),

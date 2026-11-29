@@ -195,7 +195,7 @@ void main() {
       await tapText(t, '答えを表示');
       await tapText(t, 'できた');
       await tapText(t, 'ホームに戻る');
-      expect(find.text('復習（1問）'), findsOneWidget);
+      expect(find.text('復習\n1問'), findsOneWidget);
       expect(GrowthProgress(LearningData.decode(store.raw!)).xp, 105);
       expect(t.takeException(), isNull);
       await t.pumpWidget(const SizedBox());
@@ -265,7 +265,7 @@ void main() {
         ),
       );
       await t.pumpAndSettle();
-      await tapText(t, '復習（2問）');
+      await tapText(t, '復習\n2問');
       final session = t.widget<TrainingPage>(find.byType(TrainingPage));
       expect(session.questions.map((q) => q.id).toSet(), {first.id, second.id});
       expect(LearningData.decode(store.raw!).entries.length, 2);

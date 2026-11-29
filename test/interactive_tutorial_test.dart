@@ -72,6 +72,14 @@ void main() {
                   .contains(tester.getCenter(dropdown)),
               isTrue,
             );
+            expect(
+              tester
+                  .getRect(find.bySemanticsLabel('学習モードの切り替えをタップ'))
+                  .overlaps(
+                    tester.getRect(find.widgetWithText(FilledButton, '復習\n0問')),
+                  ),
+              isFalse,
+            );
             for (var index = 0; index < 2; index++) {
               final next = find.widgetWithText(FilledButton, '次へ');
               await tester.tap(next);

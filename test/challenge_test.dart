@@ -69,7 +69,7 @@ void main() {
     'full sequential progression ends with advanced challenge completion',
     () {
       var data = cleared(16);
-      for (final stage in courseLevels) {
+      for (final stage in adventureCourseLevels) {
         final level = stage.key;
         final qs = selectStageQuestions(catalog, 'beauty', level);
         for (final q in qs.take(eightyPercent(qs.length))) {

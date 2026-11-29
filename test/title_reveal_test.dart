@@ -16,21 +16,21 @@ void main() {
       final data = LearningData()
           .withInterests(['beauty'])
           .rate(advanced.id, true, now);
-      expect(interestSkills(catalog, data).last.displayLabel, 'レベル5 ？？？');
-      expect(stageLabels(catalog, progress: data)[advanced.id], 'レベル5 ？？？');
+      expect(interestSkills(catalog, data).last.displayLabel, 'レベル7 ？？？');
+      expect(stageLabels(catalog, progress: data)[advanced.id], 'レベル7 ？？？');
       expect(GrowthProgress(data).xp, 10);
-      expect(interestSkills(catalog, data).first.displayLabel, 'レベル1 美容初心者');
+      expect(interestSkills(catalog, data).first.displayLabel, 'レベル3 美容初心者');
     },
   );
   test('challenge pass reveals only the next title and survives reload', () {
     var data = LearningData().withInterests(['beauty']);
-    expect(interestSkills(catalog, data)[1].displayLabel, 'レベル2 ？？？');
+    expect(interestSkills(catalog, data)[1].displayLabel, 'レベル4 ？？？');
     data = LearningData.decode(
       data.finishChallenge('beauty', 'stage-1', 4, 5, now).encode(),
     );
-    expect(interestSkills(catalog, data)[1].displayLabel, 'レベル2 彩りの使い手');
-    expect(interestSkills(catalog, data)[2].displayLabel, 'レベル3 ？？？');
+    expect(interestSkills(catalog, data)[1].displayLabel, 'レベル4 彩りの使い手');
+    expect(interestSkills(catalog, data)[2].displayLabel, 'レベル5 ？？？');
     final question = selectStageQuestions(catalog, 'beauty', 'stage-2').first;
-    expect(stageLabels(catalog, progress: data)[question.id], 'レベル2 彩りの使い手');
+    expect(stageLabels(catalog, progress: data)[question.id], 'レベル4 彩りの使い手');
   });
 }

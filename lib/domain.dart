@@ -39,11 +39,13 @@ class Question {
     this.topic = '',
     this.category = '',
     this.grammarUnit = '',
+    this.foundationStage,
   });
   final String id, level, scene, japanese, note;
   final String topic;
   final String category;
   final String grammarUnit;
+  final int? foundationStage;
   bool get isGrammar => grammarUnit.isNotEmpty;
   final List<AnswerExample> answers;
 
@@ -59,6 +61,7 @@ class Question {
       final id = q['id'] as String;
       final ja = q['japanese'] as String;
       final en = (q['answers'] as List).map(AnswerExample.decode).toList();
+      final foundationStage = q['foundationStage'];
       if (q['category'] != null &&
           (q['category'] is! String || !isInterest(q['category'] as String))) {
         throw const FormatException('Unknown question category');
@@ -72,6 +75,14 @@ class Question {
                 r'^[a-z]+(?:-[a-z]+)*$',
               ).hasMatch(q['grammarUnit'] as String))) {
         throw const FormatException('Invalid grammar unit');
+      }
+      if (foundationStage != null &&
+          (foundationStage is! int ||
+              foundationStage < 1 ||
+              foundationStage > 2 ||
+              q['category'] == null ||
+              q['grammarUnit'] != null)) {
+        throw const FormatException('Invalid foundation stage');
       }
       if (id.trim().isEmpty ||
           !ids.add(id) ||
@@ -94,6 +105,7 @@ class Question {
           topic: q['topic'] as String? ?? '',
           category: q['category'] as String? ?? '',
           grammarUnit: q['grammarUnit'] as String? ?? '',
+          foundationStage: foundationStage as int?,
         ),
       );
     }

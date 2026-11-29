@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:phrase_flow/activity.dart';
 import 'package:phrase_flow/domain.dart';
 import 'package:phrase_flow/grammar.dart';
+import 'package:phrase_flow/grammar_widgets.dart';
 import 'package:phrase_flow/growth.dart';
 import 'package:phrase_flow/main.dart';
 import 'package:phrase_flow/quests.dart';
@@ -24,16 +25,18 @@ void main() {
       var calls = 0;
       await t.pumpWidget(
         MaterialApp(
-          home: QuestPage(
-            data: () => data,
-            now: () => clock,
-            onClaim: (key) async {
-              calls++;
-              await gate.future;
-              final before = GrowthProgress(data);
-              data = claimQuestReward(data, key, clock);
-              return QuestReceipt(10, before, GrowthProgress(data));
-            },
+          home: Scaffold(
+            body: QuestList(
+              data: () => data,
+              now: () => clock,
+              onClaim: (key) async {
+                calls++;
+                await gate.future;
+                final before = GrowthProgress(data);
+                data = claimQuestReward(data, key, clock);
+                return QuestReceipt(10, before, GrowthProgress(data));
+              },
+            ),
           ),
         ),
       );
@@ -60,7 +63,7 @@ void main() {
     },
   );
   testWidgets(
-    'long review counts keep neighboring button top and bottom aligned',
+    'long review counts stay aligned to the right of the mode buttons',
     (t) async {
       t.view.physicalSize = const Size(411, 800);
       t.view.devicePixelRatio = 1;
@@ -73,11 +76,11 @@ void main() {
           home: Scaffold(
             body: Padding(
               padding: const EdgeInsets.all(24),
-              child: HomeLearningActions(
-                weakCount: 2073,
-                claimable: 4,
+              child: TrainingModeSwitch(
+                mode: TrainingMode.adventure,
+                onChanged: (_) {},
+                reviewCount: 2073,
                 onReview: () {},
-                onQuests: () {},
               ),
             ),
           ),
@@ -86,18 +89,19 @@ void main() {
       await t.pumpAndSettle();
       final review = find
           .ancestor(
-            of: find.text('復習（2073問）'),
+            of: find.text('復習\n2073問'),
             matching: find.byWidgetPredicate((w) => w is FilledButton),
           )
           .first;
-      final quests = find
+      final grammar = find
           .ancestor(
-            of: find.text('クエスト'),
+            of: find.text('修行モード'),
             matching: find.byWidgetPredicate((w) => w is OutlinedButton),
           )
           .first;
-      expect(t.getRect(review).top, t.getRect(quests).top);
-      expect(t.getRect(review).bottom, t.getRect(quests).bottom);
+      expect(t.getRect(review).left, greaterThan(t.getRect(grammar).right));
+      expect(t.getRect(review).top, t.getRect(grammar).top);
+      expect(t.getRect(review).bottom, t.getRect(grammar).bottom);
       expect(t.takeException(), isNull);
     },
   );
@@ -312,7 +316,7 @@ void main() {
       );
       await t.pumpAndSettle();
       await selectGrammarMode(t);
-      await tapText(t, '復習（2問）');
+      await tapText(t, '復習\n2問');
       final questions = t
           .widget<TrainingPage>(find.byType(TrainingPage))
           .questions;
@@ -333,7 +337,18 @@ void main() {
         PhraseFlowApp(store: store, loadCatalog: () async => [q]),
       );
       await t.pumpAndSettle();
+      final navigation = find.byType(NavigationBar);
+      expect(
+        t
+            .widget<NavigationBar>(navigation)
+            .destinations
+            .cast<NavigationDestination>()
+            .map((destination) => destination.label),
+        ['トレーニング', 'クエスト', '学習記録'],
+      );
       await tapText(t, 'クエスト');
+      expect(t.widget<NavigationBar>(navigation).selectedIndex, 1);
+      expect(find.text('今日のクエスト'), findsOneWidget);
       store.fail = true;
       await tapText(t, '報酬を受け取る');
       expect(find.textContaining('報酬を受け取れませんでした'), findsOneWidget);
@@ -379,7 +394,7 @@ void main() {
         PhraseFlowApp(store: store, loadCatalog: () async => [q]),
       );
       await t.pumpAndSettle();
-      expect(find.text('復習（1問）'), findsOneWidget);
+      expect(find.text('復習\n1問'), findsOneWidget);
       await tapText(t, 'クエスト');
       await tapText(t, '報酬を受け取る');
       expect(find.text('クエスト達成！'), findsOneWidget);

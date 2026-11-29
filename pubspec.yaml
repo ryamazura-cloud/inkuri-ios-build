@@ -1,7 +1,7 @@
 name: phrase_flow
 description: Offline Japanese to English sentence training.
 publish_to: none
-version: 0.16.22+51
+version: 0.16.23+52
 environment:
   sdk: '>=3.10.0 <4.0.0'
 dependencies:
@@ -36,6 +36,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/questions.json
+    - assets/foundations.json
     - assets/grammar.json
     - assets/fonts/OFL.txt
     - assets/audio/

@@ -109,10 +109,11 @@ List<LearningSkill> interestSkills(List<Question> catalog, LearningData data) {
   final result = <LearningSkill>[];
   for (final category in data.interests) {
     final groups = categoryStages(catalog, category);
-    var unlocked = true;
+    final unlocked = unlockedStageKeys(groups, category, data);
     for (final stage in courseLevels) {
       final level = stage.key;
-      final questions = groups[level]!;
+      final questions = groups[level];
+      if (questions == null) continue;
       final cleared = questions
           .where((q) => (data.entries[q.id]?.successes ?? 0) > 0)
           .length;
@@ -122,13 +123,12 @@ List<LearningSkill> interestSkills(List<Question> catalog, LearningData data) {
         level: level,
         total: questions.length,
         cleared: cleared,
-        unlocked: unlocked && questions.isNotEmpty,
+        unlocked: unlocked.contains(level),
         challengePassed: data.challengePasses.containsKey(
           challengeKey(category, level),
         ),
       );
       result.add(skill);
-      unlocked = skill.unlocked && skill.challengePassed;
     }
   }
   return result;
