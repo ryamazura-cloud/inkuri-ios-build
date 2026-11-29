@@ -188,7 +188,7 @@ void main() {
       expect(find.textContaining('10問で修行する'), findsOneWidget);
       expect(find.textContaining('冒険モードでは、「スキルツリーを見る」'), findsOneWidget);
       await tap(t, '次へ');
-      expect(find.text('2秒以内に言い始める'), findsOneWidget);
+      expect(find.text('2秒以内に考え始める'), findsOneWidget);
       expect(find.text('答えられなかったら、3〜5回声に出す'), findsOneWidget);
       expect(find.textContaining('音声を再生'), findsOneWidget);
       await tap(t, '次へ');
