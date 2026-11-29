@@ -209,7 +209,7 @@ void main() {
       await tap(t, '閉じる');
       await tap(t, '次へ');
       expect(find.text('6 / 6'), findsOneWidget);
-      expect(find.textContaining('報酬を受け取れます'), findsOneWidget);
+      expect(find.textContaining('画面下中央の「クエスト」'), findsOneWidget);
       expect(find.textContaining('挑戦で5問中4問'), findsOneWidget);
       await tap(t, 'はじめる');
       expect(find.byType(Dialog), findsNothing);
