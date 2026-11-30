@@ -2,6 +2,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:phrase_flow/domain.dart';
+import 'package:phrase_flow/grammar.dart';
 import 'package:phrase_flow/main.dart';
 import 'package:phrase_flow/growth_widgets.dart';
 import 'package:phrase_flow/monetization.dart';
@@ -19,26 +20,55 @@ void main() {
     final travel = foundations
         .where((question) => question.category == 'travel')
         .toList();
+    final food = foundations.firstWhere(
+      (question) => question.category == 'food',
+    );
+    final grammar = GrammarCatalog.decode(
+      File('assets/grammar.json').readAsStringSync(),
+    );
+    final levelTwo = travel.firstWhere(
+      (question) => question.foundationStage == 2,
+    );
+    final now = DateTime.now();
     final initial = LearningData()
-        .withInterests(['travel'])
+        .withInterests(['travel', 'food'])
         .withReviewGoal(1)
-        .rate(travel.first.id, false, DateTime.now());
+        .rate(travel.first.id, false, now)
+        .rate(levelTwo.id, false, now)
+        .rate(food.id, false, now)
+        .rate(grammar.questions.first.id, false, now);
     final store = MemoryStore()..raw = initial.encode();
     await tester.pumpWidget(
       PhraseFlowApp(
         store: store,
         monetization: Monetization(),
-        loadCatalog: () async => travel,
+        loadCatalog: () async => [...travel, food],
+        loadGrammar: () async => grammar,
       ),
     );
     await tester.pumpAndSettle();
+    expect(find.text('復習\n4問'), findsOneWidget);
     await tapText(tester, 'スキルツリーを見る');
     await tester.tap(find.byTooltip('レベル2 ？？？'));
     await tester.pumpAndSettle();
-    await tapText(tester, '復習 1問');
-    expect(find.byType(TrainingPage), findsOneWidget);
-    await tapText(tester, '答えを表示');
-    await tapText(tester, 'できた');
+    final review = find.widgetWithText(FilledButton, 'このカテゴリーを復習');
+    expect(
+      find.descendant(of: review, matching: find.text('2問')),
+      findsOneWidget,
+    );
+    await tapText(tester, 'このカテゴリーを復習');
+    expect(
+      tester
+          .widget<TrainingPage>(find.byType(TrainingPage))
+          .questions
+          .map((q) => q.id)
+          .toSet(),
+      {travel.first.id, levelTwo.id},
+    );
+    for (var i = 0; i < 2; i++) {
+      await tapText(tester, '答えを表示');
+      await tapText(tester, 'できた');
+    }
     await tapText(tester, 'スキルツリーに戻る');
     expect(find.byType(SkillTreePage), findsOneWidget);
     expect(
@@ -46,12 +76,21 @@ void main() {
       isTrue,
     );
     expect(
-      tester
-          .widget<FilledButton>(find.widgetWithText(FilledButton, '復習 0問'))
-          .onPressed,
-      isNull,
+      find.descendant(of: review, matching: find.text('0問')),
+      findsOneWidget,
     );
-    expect((await store.load()).allowance.usedSets, 1);
+    expect(tester.widget<FilledButton>(review).onPressed, isNull);
+    await tapText(tester, '旅行/観光');
+    await tapText(tester, 'グルメ/料理');
+    expect(
+      find.descendant(of: review, matching: find.text('1問')),
+      findsOneWidget,
+    );
+    expect(tester.widget<FilledButton>(review).onPressed, isNotNull);
+    final saved = await store.load();
+    expect(saved.allowance.usedSets, 1);
+    expect(saved.entries[food.id]!.needsReview, isTrue);
+    expect(saved.entries[grammar.questions.first.id]!.needsReview, isTrue);
     await tester.pumpWidget(const SizedBox());
   });
 

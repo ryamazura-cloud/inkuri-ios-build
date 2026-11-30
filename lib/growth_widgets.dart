@@ -255,7 +255,6 @@ class SkillTreePage extends StatefulWidget {
     this.initialCategory,
     this.onCategoryChanged,
     this.currentData,
-    this.reviewCount,
     this.onReview,
   });
   final List<Question> catalog;
@@ -263,8 +262,7 @@ class SkillTreePage extends StatefulWidget {
   final String? initialCategory;
   final ValueChanged<String>? onCategoryChanged;
   final LearningData Function()? currentData;
-  final int Function()? reviewCount;
-  final Future<void> Function()? onReview;
+  final Future<void> Function(List<Question>)? onReview;
   @override
   State<SkillTreePage> createState() => _SkillTreePageState();
 }
@@ -304,10 +302,10 @@ class _SkillTreePageState extends State<SkillTreePage> {
     return next < 0 ? (skills.isEmpty ? 0 : skills.length - 1) : next;
   }
 
-  Future<void> _review() async {
+  Future<void> _review(List<Question> questions) async {
     setState(() => reviewing = true);
     try {
-      await widget.onReview?.call();
+      await widget.onReview?.call(questions);
     } finally {
       if (mounted) setState(() => reviewing = false);
     }
@@ -333,7 +331,14 @@ class _SkillTreePageState extends State<SkillTreePage> {
       widget.catalog,
       data,
     ).where((s) => s.categoryId == category).toList();
-    final reviewCount = widget.reviewCount?.call() ?? 0;
+    final reviewQuestions = widget.onReview == null
+        ? const <Question>[]
+        : selectQuestions(
+            selectInterestQuestions(widget.catalog, category),
+            data,
+            reviewOnly: true,
+          );
+    final reviewCount = reviewQuestions.length;
     final example =
         skills.isEmpty || courseLevel(skills[selectedStage].level).number > 2
         ? null
@@ -344,29 +349,7 @@ class _SkillTreePageState extends State<SkillTreePage> {
           ).firstOrNull;
     return Scaffold(
       resizeToAvoidBottomInset: false,
-      appBar: AppBar(
-        title: const Text('スキルツリー', overflow: TextOverflow.ellipsis),
-        actions: [
-          if (widget.onReview != null)
-            Padding(
-              padding: const EdgeInsets.only(right: 12),
-              child: FilledButton.icon(
-                onPressed: reviewCount == 0 || reviewing ? null : _review,
-                style: FilledButton.styleFrom(
-                  backgroundColor: const Color(0xFFFFE5B8),
-                  foregroundColor: const Color(0xFF6B450F),
-                  disabledBackgroundColor: const Color(0xFFF2EBDD),
-                  disabledForegroundColor: const Color(0xFF756650),
-                  minimumSize: const Size(0, 40),
-                  padding: const EdgeInsets.symmetric(horizontal: 12),
-                  visualDensity: VisualDensity.compact,
-                ),
-                icon: const Icon(Icons.replay, size: 17),
-                label: Text('復習 $reviewCount問'),
-              ),
-            ),
-        ],
-      ),
+      appBar: AppBar(title: const Text('スキルツリー')),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
@@ -396,6 +379,68 @@ class _SkillTreePageState extends State<SkillTreePage> {
                           ),
                         ),
                       ),
+                      if (widget.onReview != null)
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+                          child: FilledButton(
+                            onPressed: reviewCount == 0 || reviewing
+                                ? null
+                                : () => _review(reviewQuestions),
+                            style: FilledButton.styleFrom(
+                              backgroundColor: const Color(0xFFFFE5B8),
+                              foregroundColor: const Color(0xFF6B450F),
+                              disabledBackgroundColor: const Color(0xFFF2EBDD),
+                              disabledForegroundColor: const Color(0xFF756650),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 13,
+                                vertical: 10,
+                              ),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(13),
+                              ),
+                              side: BorderSide(
+                                color: reviewCount == 0
+                                    ? const Color(0xFFD7CDBD)
+                                    : const Color(0xFFDBAA58),
+                              ),
+                            ),
+                            child: Row(
+                              children: [
+                                const Icon(Icons.replay, size: 21),
+                                const SizedBox(width: 9),
+                                const Expanded(
+                                  child: Text(
+                                    'このカテゴリーを復習',
+                                    style: TextStyle(
+                                      fontWeight: FontWeight.w700,
+                                    ),
+                                  ),
+                                ),
+                                const SizedBox(width: 6),
+                                DecoratedBox(
+                                  decoration: BoxDecoration(
+                                    color: reviewCount == 0
+                                        ? const Color(0xFFE7DECD)
+                                        : const Color(0xFFF8C978),
+                                    borderRadius: BorderRadius.circular(20),
+                                  ),
+                                  child: Padding(
+                                    padding: const EdgeInsets.symmetric(
+                                      horizontal: 9,
+                                      vertical: 3,
+                                    ),
+                                    child: Text(
+                                      '$reviewCount問',
+                                      style: const TextStyle(
+                                        fontWeight: FontWeight.w700,
+                                      ),
+                                    ),
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
                       const Padding(
                         padding: EdgeInsets.symmetric(horizontal: 18),
                         child: Text(

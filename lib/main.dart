@@ -603,7 +603,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
           context,
           title: '復習は、ここから',
           description:
-              '「まだ難しい」を選んだ問題は、モード切替の横にある「復習」から練習できます。スキルツリー右上からも同じ復習を開けます。初期設定では「できた」が累計5回になると復習完了です。${weak.isEmpty ? '今は復習対象がないため、ボタンはお休み中です。' : '今は${weak.length}問が復習対象になっています。'}',
+              '「まだ難しい」を選んだ問題は、モード切替の横にある「復習」から練習できます。スキルツリーでは、カテゴリー選択欄の下から、そのカテゴリーだけを復習できます。初期設定では「できた」が累計5回になると復習完了です。${weak.isEmpty ? '今は復習対象がないため、ボタンはお休み中です。' : '今は${weak.length}問が復習対象になっています。'}',
           spots: [TutorialSpot(_tutorialReview, 'review', '復習')],
           nextLabel: '確認しました',
         );
@@ -750,8 +750,8 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
           initialCategory: initialCategory ?? _lastSkillCategory,
           onCategoryChanged: (id) => _lastSkillCategory = id,
           currentData: () => data,
-          reviewCount: () => _reviewQuestions.length,
-          onReview: () => _startReview(returnToSkillTree: true),
+          onReview: (questions) =>
+              _start(only: questions, review: true, returnToSkillTree: true),
         ),
       ),
     );
@@ -790,11 +790,7 @@ class _StudyHomeState extends State<StudyHome> with WidgetsBindingObserver {
   List<Question> get _reviewQuestions =>
       selectQuestions(allQuestions, data, reviewOnly: true);
 
-  Future<void> _startReview({bool returnToSkillTree = false}) => _start(
-    only: _reviewQuestions,
-    review: true,
-    returnToSkillTree: returnToSkillTree,
-  );
+  Future<void> _startReview() => _start(only: _reviewQuestions, review: true);
 
   Future<void> _start({
     required List<Question> only,
